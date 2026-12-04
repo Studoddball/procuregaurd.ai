@@ -1,0 +1,14 @@
+# Core app + classical models (everything needed for the rule-based and TF-IDF approaches)
+streamlit>=1.50
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.3
+plotly>=5.20
+
+# Transformer approach (optional for running the app; required to TRAIN the transformer).
+# Not needed if you only use the rule-based and TF-IDF models.
+# torch>=2.1
+# transformers>=4.40
+
+# Tests
+pytest>=8.0

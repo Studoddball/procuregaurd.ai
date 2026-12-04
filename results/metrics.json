@@ -1,0 +1,809 @@
+{
+  "generated_at": "2026-12-01T11:09:54+00:00",
+  "labels": [
+    "Firm",
+    "Conditional",
+    "No Commitment"
+  ],
+  "dataset": {
+    "counts": {
+      "train": {
+        "Firm": 120,
+        "Conditional": 118,
+        "No Commitment": 114
+      },
+      "val": {
+        "Firm": 22,
+        "Conditional": 27,
+        "No Commitment": 22
+      },
+      "test": {
+        "Firm": 23,
+        "Conditional": 30,
+        "No Commitment": 24
+      },
+      "challenge": {
+        "Firm": 13,
+        "Conditional": 15,
+        "No Commitment": 12
+      }
+    }
+  },
+  "models": {
+    "rule_based": {
+      "label": "Rule-Based NLP",
+      "splits": {
+        "train": {
+          "n": 352,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 120
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 118
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 114
+            }
+          },
+          "confusion": [
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              118,
+              0
+            ],
+            [
+              0,
+              0,
+              114
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 71,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 22
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 27
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 22
+            }
+          },
+          "confusion": [
+            [
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              27,
+              0
+            ],
+            [
+              0,
+              0,
+              22
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "test": {
+          "n": 77,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 23
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 30
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 24
+            }
+          },
+          "confusion": [
+            [
+              23,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              0
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.9,
+          "macro_precision": 0.9027777777777778,
+          "macro_recall": 0.8965811965811966,
+          "macro_f1": 0.8988530465949821,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 0.9230769230769231,
+              "f1": 0.9600000000000001,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 0.875,
+              "recall": 0.9333333333333333,
+              "f1": 0.9032258064516129,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 0.8333333333333334,
+              "recall": 0.8333333333333334,
+              "f1": 0.8333333333333334,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              1
+            ],
+            [
+              0,
+              14,
+              1
+            ],
+            [
+              0,
+              2,
+              10
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 1,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.07692307692307693
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            1.0,
+            1.0
+          ],
+          "macro_f1": [
+            1.0,
+            1.0
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.8,
+            0.975
+          ],
+          "macro_f1": [
+            0.7913147582265229,
+            0.9765740559719054
+          ]
+        }
+      },
+      "errors": {
+        "test": [],
+        "challenge": [
+          {
+            "message_id": "CH007",
+            "message": "Delivery of the copper busbars is locked in for next week, no changes expected.",
+            "true_label": "Firm",
+            "pred_label": "No Commitment",
+            "confidence": null,
+            "details": "R5"
+          },
+          {
+            "message_id": "CH022",
+            "message": "Our team will try to meet your requested date of 5 December, though no guarantee is given.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": null,
+            "details": "R5"
+          },
+          {
+            "message_id": "CH031",
+            "message": "Kindly share the revised specification. We will look at delivery once we have it.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": null,
+            "details": "R2a"
+          },
+          {
+            "message_id": "CH038",
+            "message": "Hello, could you tell me which delivery address to use for the order? Thanks.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": null,
+            "details": "R3c"
+          }
+        ]
+      }
+    },
+    "tfidf": {
+      "label": "TF-IDF + Linear SVM",
+      "splits": {
+        "train": {
+          "n": 352,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 120
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 118
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 114
+            }
+          },
+          "confusion": [
+            [
+              120,
+              0,
+              0
+            ],
+            [
+              0,
+              118,
+              0
+            ],
+            [
+              0,
+              0,
+              114
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 71,
+          "accuracy": 0.971830985915493,
+          "macro_precision": 0.9722222222222222,
+          "macro_recall": 0.9753086419753086,
+          "macro_f1": 0.9726867335562988,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 22
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.9259259259259259,
+              "f1": 0.9615384615384615,
+              "support": 27
+            },
+            "No Commitment": {
+              "precision": 0.9166666666666666,
+              "recall": 1.0,
+              "f1": 0.9565217391304348,
+              "support": 22
+            }
+          },
+          "confusion": [
+            [
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              2
+            ],
+            [
+              0,
+              0,
+              22
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "test": {
+          "n": 77,
+          "accuracy": 0.948051948051948,
+          "macro_precision": 0.9482051282051281,
+          "macro_recall": 0.9555555555555556,
+          "macro_f1": 0.9489795918367347,
+          "per_class": {
+            "Firm": {
+              "precision": 0.8846153846153846,
+              "recall": 1.0,
+              "f1": 0.9387755102040816,
+              "support": 23
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.8666666666666667,
+              "f1": 0.9285714285714286,
+              "support": 30
+            },
+            "No Commitment": {
+              "precision": 0.96,
+              "recall": 1.0,
+              "f1": 0.9795918367346939,
+              "support": 24
+            }
+          },
+          "confusion": [
+            [
+              23,
+              0,
+              0
+            ],
+            [
+              3,
+              26,
+              1
+            ],
+            [
+              0,
+              0,
+              24
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 3,
+          "fn_firm": 0,
+          "conditional_called_firm": 3,
+          "fp_firm_rate": 0.05555555555555555,
+          "fn_firm_rate": 0.0
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.825,
+          "macro_precision": 0.844551282051282,
+          "macro_recall": 0.8320512820512821,
+          "macro_f1": 0.8336189048332976,
+          "per_class": {
+            "Firm": {
+              "precision": 0.6875,
+              "recall": 0.8461538461538461,
+              "f1": 0.7586206896551724,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 0.8461538461538461,
+              "recall": 0.7333333333333333,
+              "f1": 0.7857142857142856,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.9166666666666666,
+              "f1": 0.9565217391304348,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              11,
+              2,
+              0
+            ],
+            [
+              4,
+              11,
+              0
+            ],
+            [
+              1,
+              0,
+              11
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 5,
+          "fn_firm": 2,
+          "conditional_called_firm": 4,
+          "fp_firm_rate": 0.18518518518518517,
+          "fn_firm_rate": 0.15384615384615385
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            0.8961038961038961,
+            0.987012987012987
+          ],
+          "macro_f1": [
+            0.8956941630348905,
+            0.9883048874070546
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.7,
+            0.925
+          ],
+          "macro_f1": [
+            0.7049433375500738,
+            0.9279509491353443
+          ]
+        }
+      },
+      "errors": {
+        "test": [
+          {
+            "message_id": "PG0009",
+            "message": "Dear Team, Once stock is available, we will dispatch the stainless steel flanges; transit takes about ten working days. Let us know if you need any further details.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "PG0026",
+            "message": "Hi, Kindly acknowledge receipt of this email. If a freight slot is confirmed, delivery of 1000 control panels will happen within six weeks. Best regards, Lotus Packaging Solutions",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "PG0208",
+            "message": "Dear Procurement Team, If the advance payment is received, delivery of 800 pieces of brake pads will happen within 10-12 days. The updated price list is effective from next month. Warm regards, Helios Motors and Drives",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "PG0216",
+            "message": "Good morning, If the steel supply is received, delivery of 80 brake pads will happen within one week. Please note that the unit price has been revised by 3% due to higher raw material cost. Best regards, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          }
+        ],
+        "challenge": [
+          {
+            "message_id": "CH007",
+            "message": "Delivery of the copper busbars is locked in for next week, no changes expected.",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH010",
+            "message": "We shall deliver the entire lot of brake pads in 2 weeks. This is our final commitment.",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH017",
+            "message": "We are planning to complete delivery by 28 December, weather permitting.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH018",
+            "message": "Your order may be delivered in 3 weeks. The date will move if the raw material is delayed.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH022",
+            "message": "Our team will try to meet your requested date of 5 December, though no guarantee is given.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH027",
+            "message": "We intend to dispatch next week. The final date will depend on the inspection results.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          },
+          {
+            "message_id": "CH040",
+            "message": "Pricing is attached. Delivery terms will be discussed at the next meeting.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": null,
+            "details": ""
+          }
+        ]
+      }
+    }
+  },
+  "extraction": {
+    "val": {
+      "timeline": {
+        "value": 1.0,
+        "n": 71
+      },
+      "delivery_date": {
+        "value": 1.0,
+        "n": 71
+      },
+      "condition_category": {
+        "value": 1.0,
+        "n": 27
+      },
+      "supplier_from_signature": {
+        "value": 1.0,
+        "n": 56
+      },
+      "quantity": {
+        "value": 1.0,
+        "n": 71
+      },
+      "product": {
+        "value": 0.9577464788732394,
+        "n": 71
+      },
+      "evidence_token_f1": {
+        "value": 0.8185207718718444,
+        "n": 71
+      }
+    },
+    "test": {
+      "timeline": {
+        "value": 1.0,
+        "n": 77
+      },
+      "delivery_date": {
+        "value": 1.0,
+        "n": 77
+      },
+      "condition_category": {
+        "value": 1.0,
+        "n": 30
+      },
+      "supplier_from_signature": {
+        "value": 1.0,
+        "n": 59
+      },
+      "quantity": {
+        "value": 1.0,
+        "n": 77
+      },
+      "product": {
+        "value": 0.8571428571428571,
+        "n": 77
+      },
+      "evidence_token_f1": {
+        "value": 0.8200284030199239,
+        "n": 77
+      }
+    },
+    "challenge": {
+      "timeline": {
+        "value": 1.0,
+        "n": 40
+      },
+      "delivery_date": {
+        "value": 0.975,
+        "n": 40
+      },
+      "condition_category": {
+        "value": 0.7333333333333333,
+        "n": 15
+      }
+    }
+  },
+  "tfidf_grid_top10": [
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": true,
+      "C": 10.0,
+      "val_macro_f1": 0.9726867335562988,
+      "val_accuracy": 0.971830985915493
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": true,
+      "C": 100.0,
+      "val_macro_f1": 0.9726867335562988,
+      "val_accuracy": 0.971830985915493
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": false,
+      "C": 10.0,
+      "val_macro_f1": 0.9722222222222222,
+      "val_accuracy": 0.971830985915493
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": false,
+      "C": 100.0,
+      "val_macro_f1": 0.9722222222222222,
+      "val_accuracy": 0.971830985915493
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": true,
+      "C": 1.0,
+      "val_macro_f1": 0.9591155611180644,
+      "val_accuracy": 0.9577464788732394
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 2,
+      "remove_stopwords": true,
+      "C": 1.0,
+      "val_macro_f1": 0.958909853249476,
+      "val_accuracy": 0.9577464788732394
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 2,
+      "remove_stopwords": true,
+      "C": 10.0,
+      "val_macro_f1": 0.958909853249476,
+      "val_accuracy": 0.9577464788732394
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 2,
+      "remove_stopwords": true,
+      "C": 100.0,
+      "val_macro_f1": 0.958909853249476,
+      "val_accuracy": 0.9577464788732394
+    },
+    {
+      "classifier": "svm",
+      "ngram_max": 1,
+      "remove_stopwords": false,
+      "C": 1.0,
+      "val_macro_f1": 0.9451659451659452,
+      "val_accuracy": 0.943661971830986
+    },
+    {
+      "classifier": "logreg",
+      "ngram_max": 1,
+      "remove_stopwords": false,
+      "C": 100.0,
+      "val_macro_f1": 0.9443928248806298,
+      "val_accuracy": 0.943661971830986
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+message_id,split,true_label,pred_label,confidence,details
+PG0001,train,No Commitment,No Commitment,,R5
+PG0002,train,Firm,Firm,,R4a
+PG0003,train,Firm,Firm,,R4b
+PG0004,train,Firm,Firm,,R4b
+PG0005,train,Firm,Firm,,R4a;R4b
+PG0006,val,No Commitment,No Commitment,,R1a
+PG0007,val,Firm,Firm,,R4a;R4b
+PG0008,train,No Commitment,No Commitment,,R5
+PG0009,test,Conditional,Conditional,,R2a
+PG0010,train,No Commitment,No Commitment,,R1b
+PG0011,test,No Commitment,No Commitment,,R1b
+PG0012,train,Conditional,Conditional,,R3b
+PG0013,train,Conditional,Conditional,,R2a;R3b
+PG0014,train,Firm,Firm,,R4a
+PG0015,train,Conditional,Conditional,,R2a;R3c
+PG0016,val,Conditional,Conditional,,R2a;R3d
+PG0017,train,Conditional,Conditional,,R2a;R3a
+PG0018,train,Firm,Firm,,R4a;R4b
+PG0019,train,Conditional,Conditional,,R2a;R3c
+PG0020,train,Firm,Firm,,R4a;R4b
+PG0021,train,Conditional,Conditional,,R2a;R3b
+PG0022,test,Firm,Firm,,R4b;R4c
+PG0023,train,Firm,Firm,,R4a
+PG0024,train,Firm,Firm,,R4b;R4c
+PG0025,val,Firm,Firm,,R4a
+PG0026,test,Conditional,Conditional,,R2a
+PG0027,train,No Commitment,No Commitment,,R5
+PG0028,train,No Commitment,No Commitment,,R1a
+PG0029,train,Conditional,Conditional,,R2a
+PG0030,train,Conditional,Conditional,,R2a;R3c
+PG0031,val,No Commitment,No Commitment,,R1d
+PG0032,train,No Commitment,No Commitment,,R1a
+PG0033,train,No Commitment,No Commitment,,R5
+PG0034,train,Conditional,Conditional,,R2a
+PG0035,train,No Commitment,No Commitment,,R1a
+PG0036,train,Firm,Firm,,R4b
+PG0037,train,No Commitment,No Commitment,,R5
+PG0038,train,Conditional,Conditional,,R2a
+PG0039,train,Firm,Firm,,R4a;R4b
+PG0040,train,Conditional,Conditional,,R2a;R3c
+PG0041,train,Conditional,Conditional,,R2a;R3b;R3c
+PG0042,train,Conditional,Conditional,,R2a;R3a
+PG0043,val,No Commitment,No Commitment,,R5
+PG0044,train,No Commitment,No Commitment,,R5
+PG0045,val,Conditional,Conditional,,R2a;R3c
+PG0046,train,Conditional,Conditional,,R2a;R3a
+PG0047,test,No Commitment,No Commitment,,R5
+PG0048,val,Conditional,Conditional,,R2a;R3d
+PG0049,train,Firm,Firm,,R4b
+PG0050,train,Conditional,Conditional,,R2a
+PG0051,train,Conditional,Conditional,,R2a;R3b;R3c
+PG0052,train,Conditional,Conditional,,R2a;R3a
+PG0053,train,No Commitment,No Commitment,,R1c
+PG0054,test,No Commitment,No Commitment,,R1b;R1d
+PG0055,train,Firm,Firm,,R4b
+PG0056,train,Conditional,Conditional,,R2b
+PG0057,train,Conditional,Conditional,,R2a
+PG0058,train,No Commitment,No Commitment,,R5
+PG0059,train,Firm,Firm,,R4b;R4c
+PG0060,test,Firm,Firm,,R4b;R4c
+PG0061,train,No Commitment,No Commitment,,R1a
+PG0062,test,Firm,Firm,,R4a
+PG0063,val,No Commitment,No Commitment,,R1d
+PG0064,val,No Commitment,No Commitment,,R1b
+PG0065,train,Firm,Firm,,R4a;R4b
+PG0066,train,Conditional,Conditional,,R2a
+PG0067,train,Conditional,Conditional,,R2a
+PG0068,train,Firm,Firm,,R4a
+PG0069,train,No Commitment,No Commitment,,R5
+PG0070,val,Firm,Firm,,R4b
+PG0071,train,Firm,Firm,,R4a;R4b
+PG0072,test,No Commitment,No Commitment,,R1c
+PG0073,train,Conditional,Conditional,,R2a;R3c
+PG0074,train,No Commitment,No Commitment,,R1a
+PG0075,train,Conditional,Conditional,,R2a;R3a
+PG0076,train,Conditional,Conditional,,R2a;R3c
+PG0077,val,Conditional,Conditional,,R2a;R3d
+PG0078,train,Conditional,Conditional,,R2a;R3a
+PG0079,train,Conditional,Conditional,,R2a;R3a
+PG0080,test,Firm,Firm,,R4a
+PG0081,train,No Commitment,No Commitment,,R5
+PG0082,train,Conditional,Conditional,,R2a
+PG0083,val,Conditional,Conditional,,R2a;R3c
+PG0084,train,No Commitment,No Commitment,,R5
+PG0085,train,No Commitment,No Commitment,,R5
+PG0086,train,Firm,Firm,,R4a
+PG0087,train,No Commitment,No Commitment,,R5
+PG0088,test,Conditional,Conditional,,R2a
+PG0089,train,Conditional,Conditional,,R2a;R3b;R3c
+PG0090,train,Conditional,Conditional,,R2a
+PG0091,train,Conditional,Conditional,,R2a
+PG0092,val,Conditional,Conditional,,R2a;R3d
+PG0093,train,No Commitment,No Commitment,,R1b
+PG0094,test,Firm,Firm,,R4b;R4c
+PG0095,train,No Commitment,No Commitment,,R1b
+PG0096,train,No Commitment,No Commitment,,R1c
+PG0097,train,Firm,Firm,,R4b
+PG0098,train,Firm,Firm,,R4a;R4b
+PG0099,val,Firm,Firm,,R4a
+PG0100,val,Firm,Firm,,R4b
+PG0101,train,Firm,Firm,,R4a;R4b
+PG0102,train,No Commitment,No Commitment,,R5
+PG0103,train,No Commitment,No Commitment,,R1a
+PG0104,test,Firm,Firm,,R4b;R4c
+PG0105,train,Conditional,Conditional,,R2a;R3b
+PG0106,test,Firm,Firm,,R4a;R4b
+PG0107,train,Conditional,Conditional,,R2a;R3d
+PG0108,train,Firm,Firm,,R4a
+PG0109,val,No Commitment,No Commitment,,R1b
+PG0110,train,Conditional,Conditional,,R2a;R3b
+PG0111,train,No Commitment,No Commitment,,R5
+PG0112,train,Conditional,Conditional,,R2a;R3a
+PG0113,train,Conditional,Conditional,,R2b
+PG0114,train,Conditional,Conditional,,R2a
+PG0115,train,Firm,Firm,,R4b
+PG0116,train,Firm,Firm,,R4a
+PG0117,val,Conditional,Conditional,,R2a;R3a
+PG0118,train,Firm,Firm,,R4a
+PG0119,train,No Commitment,No Commitment,,R1a
+PG0120,train,Firm,Firm,,R4b
+PG0121,train,Conditional,Conditional,,R3b
+PG0122,val,No Commitment,No Commitment,,R1a
+PG0123,train,No Commitment,No Commitment,,R5
+PG0124,test,Conditional,Conditional,,R2a;R3c
+PG0125,train,No Commitment,No Commitment,,R1c
+PG0126,train,No Commitment,No Commitment,,R1a
+PG0127,val,Firm,Firm,,R4b
+PG0128,train,Conditional,Conditional,,R2a;R3b;R3c
+PG0129,train,Firm,Firm,,R4a
+PG0130,test,No Commitment,No Commitment,,R1b
+PG0131,test,Conditional,Conditional,,R2a
+PG0132,train,No Commitment,No Commitment,,R5
+PG0133,val,Firm,Firm,,R4a;R4b
+PG0134,train,No Commitment,No Commitment,,R5
+PG0135,train,Conditional,Conditional,,R2a
+PG0136,val,No Commitment,No Commitment,,R5
+PG0137,train,Firm,Firm,,R4b
+PG0138,train,Firm,Firm,,R4a;R4b
+PG0139,train,Firm,Firm,,R4a
+PG0140,train,No Commitment,No Commitment,,R1a
+PG0141,val,No Commitment,No Commitment,,R1b
+PG0142,train,No Commitment,No Commitment,,R1c;R1d
+PG0143,train,Conditional,Conditional,,R2a
+PG0144,train,Firm,Firm,,R4a;R4b
+PG0145,train,Firm,Firm,,R4b
+PG0146,val,Firm,Firm,,R4b
+PG0147,train,Firm,Firm,,R4b
+PG0148,val,No Commitment,No Commitment,,R1d
+PG0149,val,No Commitment,No Commitment,,R1a
+PG0150,train,Firm,Firm,,R4a;R4b
+PG0151,train,Firm,Firm,,R4a;R4b
+PG0152,train,No Commitment,No Commitment,,R1a
+PG0153,train,Firm,Firm,,R4a;R4b
+PG0154,train,Conditional,Conditional,,R2a;R3a
+PG0155,train,Firm,Firm,,R4b
+PG0156,train,Firm,Firm,,R4a
+PG0157,train,No Commitment,No Commitment,,R5
+PG0158,test,Firm,Firm,,R4b;R4c
+PG0159,train,Conditional,Conditional,,R2a
+PG0160,val,No Commitment,No Commitment,,R1d
+PG0161,test,Conditional,Conditional,,R2a;R3c
+PG0162,train,No Commitment,No Commitment,,R1c;R1d
+PG0163,train,No Commitment,No Commitment,,R1b
+PG0164,train,No Commitment,No Commitment,,R1c
+PG0165,train,Conditional,Conditional,,R2a
+PG0166,train,Conditional,Conditional,,R2a;R3c
+PG0167,train,Conditional,Conditional,,R2a;R3c
+PG0168,train,No Commitment,No Commitment,,R1a
+PG0169,train,Firm,Firm,,R4a;R4b
+PG0170,test,Conditional,Conditional,,R2a
+PG0171,val,No Commitment,No Commitment,,R1d
+PG0172,val,Firm,Firm,,R4b
+PG0173,train,No Commitment,No Commitment,,R5
+PG0174,train,Conditional,Conditional,,R2b
+PG0175,test,No Commitment,No Commitment,,R1b;R1d
+PG0176,val,Conditional,Conditional,,R2a;R3a
+PG0177,test,Firm,Firm,,R4a;R4b
+PG0178,train,Firm,Firm,,R4b
+PG0179,test,Firm,Firm,,R4b
+PG0180,train,Firm,Firm,,R4b
+PG0181,train,No Commitment,No Commitment,,R1c;R1d
+PG0182,test,Conditional,Conditional,,R2a
+PG0183,test,Firm,Firm,,R4a
+PG0184,train,Conditional,Conditional,,R2a;R3a
+PG0185,train,Conditional,Conditional,,R3b
+PG0186,train,Conditional,Conditional,,R2a
+PG0187,train,Firm,Firm,,R4a
+PG0188,train,Firm,Firm,,R4b
+PG0189,train,No Commitment,No Commitment,,R5
+PG0190,test,Firm,Firm,,R4b
+PG0191,test,Conditional,Conditional,,R2a;R3c
+PG0192,train,Conditional,Conditional,,R2a
+PG0193,train,No Commitment,No Commitment,,R5
+PG0194,train,Conditional,Conditional,,R2a;R3c
+PG0195,test,No Commitment,No Commitment,,R1b;R1d
+PG0196,train,Firm,Firm,,R4a;R4b
+PG0197,train,No Commitment,No Commitment,,R1c
+PG0198,train,No Commitment,No Commitment,,R1a
+PG0199,train,No Commitment,No Commitment,,R1a
+PG0200,train,Firm,Firm,,R4b
+PG0201,train,Firm,Firm,,R4b
+PG0202,train,Firm,Firm,,R4b
+PG0203,val,Firm,Firm,,R4a;R4b
+PG0204,train,Firm,Firm,,R4b
+PG0205,train,No Commitment,No Commitment,,R1a
+PG0206,val,Conditional,Conditional,,R2a;R3c
+PG0207,test,No Commitment,No Commitment,,R1c
+PG0208,test,Conditional,Conditional,,R2a
+PG0209,train,Conditional,Conditional,,R2a
+PG0210,train,No Commitment,No Commitment,,R1c;R1d
+PG0211,test,Firm,Firm,,R4a;R4b
+PG0212,train,No Commitment,No Commitment,,R5
+PG0213,val,Conditional,Conditional,,R2a;R3a
+PG0214,test,No Commitment,No Commitment,,R1b
+PG0215,train,Firm,Firm,,R4a;R4b
+PG0216,test,Conditional,Conditional,,R2a
+PG0217,test,No Commitment,No Commitment,,R5
+PG0218,train,Conditional,Conditional,,R2a;R3a
+PG0219,train,No Commitment,No Commitment,,R5
+PG0220,train,No Commitment,No Commitment,,R5
+PG0221,train,No Commitment,No Commitment,,R5
+PG0222,train,Firm,Firm,,R4b
+PG0223,train,Firm,Firm,,R4a
+PG0224,val,Firm,Firm,,R4b
+PG0225,train,No Commitment,No Commitment,,R1c;R1d
+PG0226,train,Conditional,Conditional,,R3b
+PG0227,train,Firm,Firm,,R4b;R4c
+PG0228,test,Firm,Firm,,R4b;R4c
+PG0229,train,Firm,Firm,,R4b;R4c
+PG0230,train,Conditional,Conditional,,R2a;R3c
+PG0231,train,Conditional,Conditional,,R2a;R3c
+PG0232,train,Firm,Firm,,R4b
+PG0233,train,Conditional,Conditional,,R2a
+PG0234,train,Conditional,Conditional,,R2a;R3b
+PG0235,train,Conditional,Conditional,,R2a;R3b
+PG0236,train,No Commitment,No Commitment,,R1c;R1d
+PG0237,train,Conditional,Conditional,,R2a;R3c
+PG0238,train,Firm,Firm,,R4a
+PG0239,test,Conditional,Conditional,,R2a;R3c
+PG0240,train,Conditional,Conditional,,R2a;R3a
+PG0241,train,Conditional,Conditional,,R2a;R3a
+PG0242,train,No Commitment,No Commitment,,R5
+PG0243,train,Firm,Firm,,R4b
+PG0244,train,Firm,Firm,,R4a;R4b
+PG0245,train,No Commitment,No Commitment,,R5
+PG0246,test,Conditional,Conditional,,R2a
+PG0247,train,No Commitment,No Commitment,,R1d
+PG0248,train,Firm,Firm,,R4a
+PG0249,train,Firm,Firm,,R4b
+PG0250,val,No Commitment,No Commitment,,R1b
+PG0251,train,Conditional,Conditional,,R2a;R3d
+PG0252,train,No Commitment,No Commitment,,R1c;R1d
+PG0253,test,Conditional,Conditional,,R2a
+PG0254,train,Conditional,Conditional,,R2a;R3a
+PG0255,test,Firm,Firm,,R4a
+PG0256,train,Firm,Firm,,R4a
+PG0257,train,Conditional,Conditional,,R2a;R3c
+PG0258,val,Firm,Firm,,R4a
+PG0259,train,Conditional,Conditional,,R2a;R3a
+PG0260,train,No Commitment,No Commitment,,R5
+PG0261,train,Firm,Firm,,R4a
+PG0262,train,No Commitment,No Commitment,,R5
+PG0263,train,No Commitment,No Commitment,,R5
+PG0264,train,Firm,Firm,,R4a;R4b
+PG0265,train,No Commitment,No Commitment,,R1c
+PG0266,train,Conditional,Conditional,,R2a;R3b
+PG0267,test,No Commitment,No Commitment,,R5
+PG0268,train,No Commitment,No Commitment,,R1a
+PG0269,train,Firm,Firm,,R4a
+PG0270,train,No Commitment,No Commitment,,R5
+PG0271,train,Conditional,Conditional,,R2a
+PG0272,train,Firm,Firm,,R4b
+PG0273,train,No Commitment,No Commitment,,R5
+PG0274,train,No Commitment,No Commitment,,R1c
+PG0275,train,Firm,Firm,,R4a
+PG0276,train,Firm,Firm,,R4a;R4b
+PG0277,train,No Commitment,No Commitment,,R5
+PG0278,train,Conditional,Conditional,,R2a
+PG0279,train,No Commitment,No Commitment,,R1a
+PG0280,train,Firm,Firm,,R4b
+PG0281,test,Firm,Firm,,R4a;R4b
+PG0282,train,Firm,Firm,,R4a;R4b
+PG0283,train,Conditional,Conditional,,R2a;R3a
+PG0284,train,No Commitment,No Commitment,,R1c
+PG0285,train,No Commitment,No Commitment,,R1a
+PG0286,train,No Commitment,No Commitment,,R1a
+PG0287,train,Firm,Firm,,R4b
+PG0288,test,Conditional,Conditional,,R2a;R3c
+PG0289,train,Firm,Firm,,R4b
+PG0290,train,Conditional,Conditional,,R2a;R3a
+PG0291,train,No Commitment,No Commitment,,R5
+PG0292,train,No Commitment,No Commitment,,R5
+PG0293,val,Conditional,Conditional,,R2a;R3b
+PG0294,train,Firm,Firm,,R4a;R4b
+PG0295,val,No Commitment,No Commitment,,R5
+PG0296,train,No Commitment,No Commitment,,R1a
+PG0297,train,Conditional,Conditional,,R2a;R3b
+PG0298,train,Firm,Firm,,R4b
+PG0299,train,No Commitment,No Commitment,,R1c
+PG0300,train,Conditional,Conditional,,R2a;R3b
+PG0301,train,Firm,Firm,,R4b
+PG0302,train,Conditional,Conditional,,R2a;R3a
+PG0303,train,Firm,Firm,,R4a
+PG0304,test,No Commitment,No Commitment,,R5
+PG0305,test,Firm,Firm,,R4a
+PG0306,train,Firm,Firm,,R4a;R4b
+PG0307,train,Firm,Firm,,R4b;R4c
+PG0308,train,Firm,Firm,,R4a;R4b
+PG0309,train,Conditional,Conditional,,R2a;R3d
+PG0310,train,Firm,Firm,,R4b
+PG0311,train,Conditional,Conditional,,R2a;R3a
+PG0312,train,Conditional,Conditional,,R2a;R3a
+PG0313,train,Conditional,Conditional,,R2a;R3b
+PG0314,val,Conditional,Conditional,,R2a;R3d
+PG0315,train,No Commitment,No Commitment,,R1c
+PG0316,train,Firm,Firm,,R4b
+PG0317,train,No Commitment,No Commitment,,R5
+PG0318,test,Conditional,Conditional,,R2a;R3c
+PG0319,train,Firm,Firm,,R4b
+PG0320,train,Firm,Firm,,R4b
+PG0321,train,Firm,Firm,,R4a
+PG0322,train,Firm,Firm,,R4b
+PG0323,train,Conditional,Conditional,,R2a;R3d
+PG0324,train,Firm,Firm,,R4b
+PG0325,val,Firm,Firm,,R4b
+PG0326,test,No Commitment,No Commitment,,R1b
+PG0327,train,Firm,Firm,,R4b
+PG0328,val,No Commitment,No Commitment,,R1a
+PG0329,train,No Commitment,No Commitment,,R5
+PG0330,train,No Commitment,No Commitment,,R5
+PG0331,train,No Commitment,No Commitment,,R1c
+PG0332,train,Firm,Firm,,R4a;R4b
+PG0333,train,No Commitment,No Commitment,,R1a
+PG0334,train,Firm,Firm,,R4a
+PG0335,train,Firm,Firm,,R4b
+PG0336,test,Firm,Firm,,R4a;R4b
+PG0337,train,No Commitment,No Commitment,,R1a
+PG0338,train,Conditional,Conditional,,R2a
+PG0339,train,Conditional,Conditional,,R2a;R3c
+PG0340,val,Conditional,Conditional,,R2a;R3c
+PG0341,test,No Commitment,No Commitment,,R1c
+PG0342,train,No Commitment,No Commitment,,R5
+PG0343,train,Conditional,Conditional,,R2a;R3b
+PG0344,test,Conditional,Conditional,,R2a
+PG0345,train,Conditional,Conditional,,R2a;R3b
+PG0346,test,No Commitment,No Commitment,,R1b
+PG0347,train,Firm,Firm,,R4b
+PG0348,train,Conditional,Conditional,,R2a;R3d
+PG0349,train,Firm,Firm,,R4b
+PG0350,train,Firm,Firm,,R4a
+PG0351,train,No Commitment,No Commitment,,R5
+PG0352,train,Conditional,Conditional,,R2b
+PG0353,train,Conditional,Conditional,,R2a
+PG0354,val,Conditional,Conditional,,R2a;R3a
+PG0355,train,Conditional,Conditional,,R2a;R3b
+PG0356,test,No Commitment,No Commitment,,R5
+PG0357,val,Firm,Firm,,R4b
+PG0358,test,Conditional,Conditional,,R2a
+PG0359,train,Conditional,Conditional,,R2a;R3c
+PG0360,train,Firm,Firm,,R4a
+PG0361,train,No Commitment,No Commitment,,R5
+PG0362,train,Conditional,Conditional,,R2a;R3b
+PG0363,train,Conditional,Conditional,,R2a
+PG0364,train,Firm,Firm,,R4a
+PG0365,test,No Commitment,No Commitment,,R1b;R1d
+PG0366,train,Conditional,Conditional,,R2a;R3a
+PG0367,train,Conditional,Conditional,,R2b
+PG0368,val,Firm,Firm,,R4a;R4b
+PG0369,val,Conditional,Conditional,,R2a;R3b
+PG0370,train,Conditional,Conditional,,R2a
+PG0371,train,Conditional,Conditional,,R2a;R3b
+PG0372,train,Conditional,Conditional,,R2a;R3a
+PG0373,val,Conditional,Conditional,,R2a;R3d
+PG0374,train,Firm,Firm,,R4a;R4b
+PG0375,train,Firm,Firm,,R4a;R4b
+PG0376,train,Firm,Firm,,R4a
+PG0377,val,No Commitment,No Commitment,,R1a
+PG0378,train,No Commitment,No Commitment,,R5
+PG0379,test,No Commitment,No Commitment,,R1c
+PG0380,train,Firm,Firm,,R4a
+PG0381,train,Firm,Firm,,R4a;R4b
+PG0382,train,No Commitment,No Commitment,,R5
+PG0383,train,No Commitment,No Commitment,,R5
+PG0384,train,Conditional,Conditional,,R2a
+PG0385,val,Conditional,Conditional,,R2a;R3d
+PG0386,train,Conditional,Conditional,,R2a;R3a
+PG0387,test,Firm,Firm,,R4a
+PG0388,train,No Commitment,No Commitment,,R1b
+PG0389,train,Firm,Firm,,R4a
+PG0390,train,Firm,Firm,,R4b
+PG0391,val,Firm,Firm,,R4a
+PG0392,train,Firm,Firm,,R4a
+PG0393,train,Conditional,Conditional,,R2a;R3c
+PG0394,test,Conditional,Conditional,,R2a
+PG0395,test,Firm,Firm,,R4b
+PG0396,train,No Commitment,No Commitment,,R5
+PG0397,val,Conditional,Conditional,,R2a;R3c
+PG0398,train,No Commitment,No Commitment,,R1b
+PG0399,val,Conditional,Conditional,,R2a;R3b
+PG0400,val,Firm,Firm,,R4b
+PG0401,train,No Commitment,No Commitment,,R5
+PG0402,val,Conditional,Conditional,,R2a;R3c
+PG0403,train,Conditional,Conditional,,R3b
+PG0404,train,Conditional,Conditional,,R2a
+PG0405,train,Conditional,Conditional,,R2a;R3a
+PG0406,test,Conditional,Conditional,,R2a;R3c
+PG0407,train,Firm,Firm,,R4a;R4b
+PG0408,train,Firm,Firm,,R4a;R4b
+PG0409,val,Conditional,Conditional,,R2a;R3d
+PG0410,train,Firm,Firm,,R4b
+PG0411,train,Firm,Firm,,R4b
+PG0412,val,No Commitment,No Commitment,,R1b
+PG0413,test,No Commitment,No Commitment,,R1c
+PG0414,train,Conditional,Conditional,,R2a;R3b
+PG0415,test,No Commitment,No Commitment,,R1b
+PG0416,train,No Commitment,No Commitment,,R1c
+PG0417,train,Conditional,Conditional,,R2a
+PG0418,train,No Commitment,No Commitment,,R5
+PG0419,train,No Commitment,No Commitment,,R5
+PG0420,test,Conditional,Conditional,,R2a;R3c
+PG0421,train,Firm,Firm,,R4b
+PG0422,val,Conditional,Conditional,,R2a;R3a
+PG0423,train,No Commitment,No Commitment,,R5
+PG0424,train,No Commitment,No Commitment,,R1c
+PG0425,test,Conditional,Conditional,,R2a;R3c
+PG0426,val,Firm,Firm,,R4a
+PG0427,val,No Commitment,No Commitment,,R5
+PG0428,train,No Commitment,No Commitment,,R5
+PG0429,train,No Commitment,No Commitment,,R5
+PG0430,train,Conditional,Conditional,,R2a;R3a
+PG0431,test,Firm,Firm,,R4b
+PG0432,train,Firm,Firm,,R4a;R4b
+PG0433,train,Conditional,Conditional,,R2a
+PG0434,test,No Commitment,No Commitment,,R1b;R1d
+PG0435,train,Firm,Firm,,R4b;R4c
+PG0436,test,No Commitment,No Commitment,,R1b;R1d
+PG0437,train,No Commitment,No Commitment,,R1a
+PG0438,train,Firm,Firm,,R4b
+PG0439,train,Firm,Firm,,R4b
+PG0440,val,No Commitment,No Commitment,,R1a
+PG0441,train,Conditional,Conditional,,R2b
+PG0442,train,No Commitment,No Commitment,,R5
+PG0443,val,Conditional,Conditional,,R2a;R3b
+PG0444,train,Conditional,Conditional,,R2a
+PG0445,train,Conditional,Conditional,,R2a;R3a
+PG0446,train,Conditional,Conditional,,R2a;R3a
+PG0447,train,Firm,Firm,,R4a
+PG0448,train,No Commitment,No Commitment,,R1a
+PG0449,val,Firm,Firm,,R4a;R4b
+PG0450,train,Conditional,Conditional,,R2a;R3a
+PG0451,train,Firm,Firm,,R4b
+PG0452,train,No Commitment,No Commitment,,R1c
+PG0453,train,Conditional,Conditional,,R2a
+PG0454,test,Conditional,Conditional,,R2a;R3c
+PG0455,test,Conditional,Conditional,,R2a
+PG0456,val,Conditional,Conditional,,R2a;R3b
+PG0457,val,No Commitment,No Commitment,,R1d
+PG0458,train,No Commitment,No Commitment,,R1c;R1d
+PG0459,test,Conditional,Conditional,,R2a
+PG0460,train,Conditional,Conditional,,R2a;R3a
+PG0461,train,Firm,Firm,,R4a;R4b
+PG0462,test,Firm,Firm,,R4b
+PG0463,train,Conditional,Conditional,,R2a;R3a
+PG0464,train,Conditional,Conditional,,R2a
+PG0465,test,Conditional,Conditional,,R2a;R3c
+PG0466,train,No Commitment,No Commitment,,R1c
+PG0467,train,No Commitment,No Commitment,,R1c
+PG0468,train,Conditional,Conditional,,R2a;R3c
+PG0469,train,No Commitment,No Commitment,,R1c
+PG0470,test,Conditional,Conditional,,R2a
+PG0471,train,No Commitment,No Commitment,,R1c;R1d
+PG0472,val,Conditional,Conditional,,R2a;R3d
+PG0473,train,No Commitment,No Commitment,,R5
+PG0474,train,No Commitment,No Commitment,,R5
+PG0475,train,Firm,Firm,,R4b
+PG0476,test,No Commitment,No Commitment,,R1c
+PG0477,test,No Commitment,No Commitment,,R5
+PG0478,test,Firm,Firm,,R4a;R4b
+PG0479,train,Firm,Firm,,R4a;R4b
+PG0480,val,Conditional,Conditional,,R2a;R3d
+PG0481,train,Firm,Firm,,R4a
+PG0482,train,Firm,Firm,,R4a
+PG0483,train,No Commitment,No Commitment,,R1c;R1d
+PG0484,test,Conditional,Conditional,,R2a
+PG0485,train,Firm,Firm,,R4b
+PG0486,val,Conditional,Conditional,,R2a;R3d
+PG0487,train,No Commitment,No Commitment,,R1c;R1d
+PG0488,train,Firm,Firm,,R4a
+PG0489,train,Conditional,Conditional,,R2a;R3b;R3c
+PG0490,val,Firm,Firm,,R4a
+PG0491,val,No Commitment,No Commitment,,R5
+PG0492,train,Firm,Firm,,R4a
+PG0493,train,Conditional,Conditional,,R2a;R3b
+PG0494,test,Conditional,Conditional,,R2a
+PG0495,val,Firm,Firm,,R4b
+PG0496,train,No Commitment,No Commitment,,R5
+PG0497,test,Conditional,Conditional,,R2a;R3c
+PG0498,train,No Commitment,No Commitment,,R1c
+PG0499,val,Firm,Firm,,R4b
+PG0500,train,Conditional,Conditional,,R2a;R3b
+CH001,challenge,Firm,Firm,,R4c
+CH002,challenge,Firm,Firm,,R4a;R4b
+CH003,challenge,Firm,Firm,,R4a
+CH004,challenge,Firm,Firm,,R4b
+CH005,challenge,Firm,Firm,,R4b
+CH006,challenge,Firm,Firm,,R4b
+CH007,challenge,Firm,No Commitment,,R5
+CH008,challenge,Firm,Firm,,R4a
+CH009,challenge,Firm,Firm,,R4b
+CH010,challenge,Firm,Firm,,R4b
+CH011,challenge,Firm,Firm,,R4d
+CH012,challenge,Firm,Firm,,R4b
+CH013,challenge,Firm,Firm,,R4a;R4c
+CH014,challenge,Conditional,Conditional,,R2a
+CH015,challenge,Conditional,Conditional,,R2a
+CH016,challenge,Conditional,Conditional,,R2a;R3c
+CH017,challenge,Conditional,Conditional,,R2a;R3a
+CH018,challenge,Conditional,Conditional,,R3c
+CH019,challenge,Conditional,Conditional,,R2a;R3c
+CH020,challenge,Conditional,Conditional,,R2a
+CH021,challenge,Conditional,Conditional,,R3b
+CH022,challenge,Conditional,No Commitment,,R5
+CH023,challenge,Conditional,Conditional,,R2a;R3c
+CH024,challenge,Conditional,Conditional,,R2a;R3c
+CH025,challenge,Conditional,Conditional,,R2a
+CH026,challenge,Conditional,Conditional,,R2a;R3b
+CH027,challenge,Conditional,Conditional,,R3a
+CH028,challenge,Conditional,Conditional,,R3c
+CH029,challenge,No Commitment,No Commitment,,R5
+CH030,challenge,No Commitment,No Commitment,,R1c
+CH031,challenge,No Commitment,Conditional,,R2a
+CH032,challenge,No Commitment,No Commitment,,R5
+CH033,challenge,No Commitment,No Commitment,,R5
+CH034,challenge,No Commitment,No Commitment,,R5
+CH035,challenge,No Commitment,No Commitment,,R5
+CH036,challenge,No Commitment,No Commitment,,R5
+CH037,challenge,No Commitment,No Commitment,,R1a
+CH038,challenge,No Commitment,Conditional,,R3c
+CH039,challenge,No Commitment,No Commitment,,R1d
+CH040,challenge,No Commitment,No Commitment,,R1c
