@@ -1,25 +1,26 @@
 """Approach 3 - Pretrained transformer (DistilBERT) fine-tuned for 3-class classification.
 
-Training is done by evaluation/train_transformer.py (CPU: ~10-20 min, free Colab GPU: ~2 min).
+Training is done by evaluation/train_transformer.py (DistilBERT, key "transformer"; or --model xlm-roberta-base --key xlmr) (CPU: ~10-20 min, free Colab GPU: ~2 min).
 It saves the fine-tuned model to models/saved/transformer/. This module only does inference
 and imports torch / transformers lazily, so the rest of the app works without them.
 
-NOTE: this file could not be executed in the sandbox where it was written (PyTorch and
-Transformers were not installable there). It is standard Hugging Face code, but run
-`python -m evaluation.train_transformer --smoke` first and report any error.
+The DistilBERT path was verified end-to-end on a Colab T4 (training + prediction). The XLM-RoBERTa
+path uses the same code with a different checkpoint and has not been run yet.
 """
 from __future__ import annotations
 
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_DIR = ROOT / "models" / "saved" / "transformer"
+MODEL_DIRS = {"transformer": ROOT / "models" / "saved" / "transformer",     # DistilBERT
+              "xlmr": ROOT / "models" / "saved" / "xlmr"}                   # XLM-RoBERTa (multilingual)
+MODEL_DIR = MODEL_DIRS["transformer"]
 LABELS = ["Firm", "Conditional", "No Commitment"]
 _CACHE: dict = {}
 
 
-def is_trained() -> bool:
-    return (MODEL_DIR / "config.json").exists()
+def is_trained(key: str = "transformer") -> bool:
+    return (MODEL_DIRS[key] / "config.json").exists()
 
 
 def torch_available() -> tuple[bool, str]:
@@ -31,20 +32,20 @@ def torch_available() -> tuple[bool, str]:
         return False, f"torch/transformers not importable ({exc.__class__.__name__}). pip install torch transformers"
 
 
-def _load():
-    if "m" not in _CACHE:
+def _load(key: str = "transformer"):
+    if key not in _CACHE:
         import torch
         from transformers import AutoModelForSequenceClassification, AutoTokenizer
-        tok = AutoTokenizer.from_pretrained(MODEL_DIR)
-        model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIR)
+        tok = AutoTokenizer.from_pretrained(MODEL_DIRS[key])
+        model = AutoModelForSequenceClassification.from_pretrained(MODEL_DIRS[key])
         model.eval()
-        _CACHE["m"] = (tok, model, torch)
-    return _CACHE["m"]
+        _CACHE[key] = (tok, model, torch)
+    return _CACHE[key]
 
 
-def predict(texts, batch_size: int = 16, max_length: int = 128):
+def predict(texts, batch_size: int = 16, max_length: int = 128, key: str = "transformer"):
     texts = [str(t) for t in texts]
-    tok, model, torch = _load()
+    tok, model, torch = _load(key)
     id2label = {int(k): v for k, v in model.config.id2label.items()}
     out = []
     with torch.no_grad():

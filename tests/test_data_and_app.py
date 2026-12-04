@@ -27,6 +27,31 @@ def test_challenge_set_not_in_training_data():
     assert not set(ch["message"]) & set(DATA["message"])
 
 
+def test_indian_test_set_is_independent_and_complete():
+    ind = pd.read_csv(ROOT / "data" / "indian_test_set.csv", keep_default_na=False)
+    ch = pd.read_csv(ROOT / "data" / "challenge_set.csv", keep_default_na=False)
+    assert len(ind) == 120 and ind["commitment_status"].value_counts().eq(40).all()
+    assert set(ind["split"]) == {"indian"}
+    assert not set(ind["message"]) & set(DATA["message"])      # never in the main dataset
+    assert not set(ind["message"]) & set(ch["message"])
+    assert not ind["message"].duplicated().any()
+    assert (ind["second_annotator_label"] == "").all()          # to be filled in by teammates
+    # no near-duplicates of training messages (word 3-gram Jaccard)
+    import re
+
+    def grams(t):
+        w = re.findall(r"[a-z0-9]+", t.lower())
+        return {tuple(w[i:i + 3]) for i in range(max(1, len(w) - 2))}
+    tr = [grams(m) for m in DATA[DATA["split"] == "train"]["message"]]
+    worst = max(max(len(g & h) / len(g | h) for h in tr) for g in map(grams, ind["message"]))
+    assert worst < 0.5
+
+
+def test_v1_archive_is_prefix_of_current_dataset():
+    v1 = pd.read_csv(ROOT / "data" / "supplier_messages_v1.csv", keep_default_na=False)
+    assert DATA.iloc[:len(v1)].reset_index(drop=True).equals(v1)
+
+
 # ---------- upload parsing ----------
 def test_parse_upload_ok():
     df, w = parse_upload(b"message_id,message\nA1,We confirm delivery in 3 days.\nA2,\nA3,Will update soon\n")
@@ -49,10 +74,10 @@ def test_timeline_to_days():
 
 
 # ---------- saved predictions -> frame ----------
-@pytest.mark.parametrize("key", ["rule_based", "tfidf"])
+@pytest.mark.parametrize("key", ["rule_based", "tfidf", "naive_bayes", "random_forest", "grad_boost", "mlp"])
 def test_frame_has_predictions_and_extraction(key):
     f = get_frame(key, "All messages in the dataset")
-    assert len(f) == 500 and f["pred_label"].notna().all() and "x_timeline" in f
+    assert len(f) == len(DATA) and f["pred_label"].notna().all() and "x_timeline" in f
     t = get_frame(key, "Held-out test split only")
     assert set(t["split"]) == {"test"}
 
@@ -96,10 +121,12 @@ def test_analysis_bad_csv_shows_error():
     assert st.error.call_count == 1
 
 
-def test_transformer_listed_unavailable_not_faked():
+@pytest.mark.parametrize("key", ["transformer", "xlmr", "lstm", "cnn"])
+def test_torch_models_listed_unavailable_not_faked(key):
     from models import registry
-    ok, why = registry.live_status()["transformer"]
+    ok, why = registry.live_status()[key]
     assert not ok and why  # no trained model in this repo snapshot -> must say so
+    assert not registry.has_predictions(key)
 
 
 def test_app_entrypoint_runs():

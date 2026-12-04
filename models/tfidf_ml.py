@@ -27,10 +27,11 @@ DATA_PATH = ROOT / "data" / "supplier_messages.csv"
 LABELS = ["Firm", "Conditional", "No Commitment"]
 
 
-def make_vectorizer(ngram_max: int = 2, remove_stopwords: bool = False):
+def make_vectorizer(ngram_max: int = 2, remove_stopwords: bool = False, max_features: int | None = None):
     return TfidfVectorizer(
         lowercase=False, preprocessor=partial(preprocess_for_ml, remove_stopwords=remove_stopwords),
         token_pattern=r"\S+", ngram_range=(1, ngram_max), sublinear_tf=True, min_df=1,
+        max_features=max_features,
     )
 
 

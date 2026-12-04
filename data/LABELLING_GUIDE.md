@@ -34,4 +34,4 @@ Each message is labelled by what the supplier says about **delivery**. Judge the
 
 ## Inter-annotator check (to do before final submission)
 
-`data/review_sample.csv` holds 60 random messages. Two team members should label them independently **without** looking at the `label_by_construction` column, then compute Cohen's kappa and resolve disagreements. The current labels come from the generator, not from human annotation.
+`data/indian_test_set_for_annotators.csv` holds the 120 independently written messages with no labels (see `INDIAN_TEST_SET_CARD.md` and `python -m evaluation.annotator_agreement`). `data/review_sample.csv` holds 60 random template messages. Two team members should label them independently **without** looking at the `label_by_construction` column, then compute Cohen's kappa and resolve disagreements. The current labels come from the generator, not from human annotation.

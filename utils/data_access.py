@@ -29,7 +29,8 @@ def load_metrics():
 
 
 def available_prediction_keys():
-    return [k for k in ["rule_based", "tfidf", "transformer"] if (RESULTS / f"predictions_{k}.csv").exists()]
+    from models.registry import MODEL_KEYS
+    return [k for k in MODEL_KEYS if (RESULTS / f"predictions_{k}.csv").exists()]
 
 
 def timeline_to_days(text: str):

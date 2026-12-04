@@ -52,6 +52,10 @@ NON_COMMIT = [
        r"\bwill be discussed\b|\bwill follow\b(?!\W+(?:within|in|by|on)\b)"),
     _r("R1d", NONE, "Order still under review / being checked / waiting",
        r"\b(?:under review|is being reviewed|checking|reviewing|looking into|waiting for|in progress|do not expect|not expect)\b"),
+    _r("R1e", NONE, "Negated delivery: 'will not deliver / won't get delivery / will not be delivered / not possible to deliver'",
+       r"\b(?:will|shall|would) not (?:be able to )?(?:deliver|dispatch|ship|supply|send|reach|arrive|get|receive|be (?:delivered|dispatched|shipped|supplied|sent|ready))|"
+       r"\b(?:delivery|dispatch|shipment|supply)\b(?:\W+\w+){0,6}?\W+(?:will not|is not|are not|would not) (?:be )?(?:possible|feasible|happen|done|made)\b|"
+       r"\bnot (?:be )?possible to (?:deliver|dispatch|ship|supply)\b"),
 ]
 CONDITIONS = [
     _r("R2a", COND, "Explicit condition word (subject to / depends on / provided / if / unless / once ...)",

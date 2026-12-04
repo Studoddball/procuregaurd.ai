@@ -2,15 +2,16 @@
 
     python -m evaluation.train_transformer              # full run
     python -m evaluation.train_transformer --smoke      # 1 epoch on 32 messages (checks the setup)
+    python -m evaluation.train_transformer --model xlm-roberta-base --key xlmr --lr 2e-5 --epochs 6 --warmup 0.1
 
-Reads data/supplier_messages.csv (train/val splits) and data/challenge_set.csv.
+Reads data/supplier_messages.csv (train/val splits), data/challenge_set.csv and data/indian_test_set.csv.
 Selects the best epoch on VALIDATION macro-F1, saves the model to models/saved/transformer/
 and writes results/predictions_transformer.csv for every message (test and challenge
-messages are only predicted, never trained on or used for selection).
+messages, and the Indian-English test set, are only predicted - never trained on or used for selection).
 
 Requires: pip install torch transformers   (GPU optional; CPU takes roughly 10-20 minutes)
 
-NOTE: written without being able to run PyTorch in the authoring sandbox. Run --smoke first.
+Run --smoke first. (First verified end-to-end on a Colab T4 with the original 500 messages; retrain after any data change.)
 """
 from __future__ import annotations
 
@@ -22,12 +23,14 @@ from sklearn.metrics import f1_score
 
 from evaluation.common import LABELS, ROOT, load_all, write_predictions
 
-OUT_DIR = ROOT / "models" / "saved" / "transformer"
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="distilbert-base-uncased")
+    ap.add_argument("--key", default="transformer", choices=["transformer", "xlmr"],
+                    help="where results are saved: transformer = DistilBERT, xlmr = XLM-RoBERTa")
+    ap.add_argument("--warmup", type=float, default=0.0, help="fraction of steps for linear LR warm-up (use 0.1 for XLM-R)")
     ap.add_argument("--epochs", type=int, default=5)
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--lr", type=float, default=5e-5)
@@ -35,6 +38,7 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--smoke", action="store_true", help="tiny run to verify the environment")
     args = ap.parse_args()
+    out_dir = ROOT / "models" / "saved" / args.key
 
     import torch
     from torch.utils.data import DataLoader
@@ -79,7 +83,9 @@ def main():
 
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
     steps = args.epochs * ((len(train) + args.batch_size - 1) // args.batch_size)
-    sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: max(0.0, 1 - s / max(1, steps)))
+    warm = int(args.warmup * steps)
+    sched = torch.optim.lr_scheduler.LambdaLR(
+        opt, lambda s: (s + 1) / warm if s < warm else max(0.0, 1 - (s - warm) / max(1, steps - warm)))
     best_f1, best_state = -1.0, None
     for ep in range(1, args.epochs + 1):
         model.train()
@@ -102,12 +108,12 @@ def main():
     if args.smoke:
         print("smoke test OK - nothing saved. Run without --smoke for the real training.")
         return
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(OUT_DIR)
-    tok.save_pretrained(OUT_DIR)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    model.save_pretrained(out_dir)
+    tok.save_pretrained(out_dir)
     pred, conf = predict_frame(df)
-    write_predictions("transformer", df, [dict(label=l, confidence=c) for l, c in zip(pred, conf)])
-    print("saved model to", OUT_DIR, "and predictions to results/predictions_transformer.csv")
+    write_predictions(args.key, df, [dict(label=l, confidence=c) for l, c in zip(pred, conf)])
+    print("saved model to", out_dir, "and predictions to", f"results/predictions_{args.key}.csv")
 
 
 if __name__ == "__main__":

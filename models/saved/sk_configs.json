@@ -1,0 +1,40 @@
+{
+  "naive_bayes": {
+    "variant": "complement",
+    "alpha": 0.1,
+    "ngram_max": 2,
+    "remove_stopwords": false,
+    "val_macro_f1": 0.9420029893147582,
+    "selected_on": "validation macro-F1 (train split fitted)"
+  },
+  "random_forest": {
+    "n_estimators": 400,
+    "max_depth": null,
+    "ngram_max": 2,
+    "remove_stopwords": false,
+    "max_features": 3000,
+    "val_macro_f1": 0.9902421652421652,
+    "selected_on": "validation macro-F1 (train split fitted)"
+  },
+  "grad_boost": {
+    "n_estimators": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "ngram_max": 1,
+    "remove_stopwords": false,
+    "max_features": 3000,
+    "val_macro_f1": 0.9468347780404519,
+    "selected_on": "validation macro-F1 (train split fitted)"
+  },
+  "mlp": {
+    "hidden": [
+      128
+    ],
+    "alpha": 0.01,
+    "ngram_max": 2,
+    "remove_stopwords": false,
+    "max_features": null,
+    "val_macro_f1": 0.9761241795123111,
+    "selected_on": "validation macro-F1 (train split fitted)"
+  }
+}

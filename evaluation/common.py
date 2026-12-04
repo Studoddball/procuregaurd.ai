@@ -19,9 +19,14 @@ def load_challenge() -> pd.DataFrame:
     return pd.read_csv(DATA / "challenge_set.csv", keep_default_na=False)
 
 
+def load_indian() -> pd.DataFrame:
+    """Independently written Indian-English test set (never used for training or tuning)."""
+    return pd.read_csv(DATA / "indian_test_set.csv", keep_default_na=False)
+
+
 def load_all() -> pd.DataFrame:
-    """Main dataset + challenge set (split column: train / val / test / challenge)."""
-    return pd.concat([load_main(), load_challenge()], ignore_index=True)
+    """Main dataset + challenge set + Indian test set (split: train / val / test / challenge / indian)."""
+    return pd.concat([load_main(), load_challenge(), load_indian()], ignore_index=True)
 
 
 def write_predictions(key: str, df: pd.DataFrame, preds: list[dict]) -> Path:

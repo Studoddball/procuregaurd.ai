@@ -18,10 +18,8 @@ import pandas as pd
 from evaluation.common import LABELS, RESULTS, load_all, load_main
 from evaluation.metrics import bootstrap_ci, classification_metrics
 from extraction.extractor import NS, apply_class, extract
-from models.registry import model_label
-
-MODEL_KEYS = ["rule_based", "tfidf", "transformer"]
-SPLITS = ["train", "val", "test", "challenge"]
+from models.registry import MODEL_KEYS, model_label
+SPLITS = ["train", "val", "test", "challenge", "indian"]
 
 
 def _tok(s):
@@ -42,7 +40,7 @@ def _f1(a, b):
 def extraction_eval(df: pd.DataFrame) -> dict:
     """Evaluate the extractor using the GOLD class (isolates extraction quality from classification)."""
     out = {}
-    for split in ["val", "test", "challenge"]:
+    for split in ["val", "test", "challenge", "indian"]:
         sub = df[df.split == split]
         acc = {"timeline": [], "delivery_date": [], "condition_category": [], "supplier_from_signature": [], "quantity": [], "product": [], "evidence_token_f1": []}
         for _, r in sub.iterrows():
@@ -52,7 +50,7 @@ def extraction_eval(df: pd.DataFrame) -> dict:
             if r.commitment_status == "Conditional":
                 got = ex.conditions[0]["category"] if ex.conditions else "None"
                 acc["condition_category"].append(got == r.condition)
-            if r.supplier_name != "Challenge sample" and r.supplier_name in r.message:
+            if r.supplier_name not in ("Challenge sample", "Indian test sample") and r.supplier_name in r.message:
                 acc["supplier_from_signature"].append(ex.supplier == r.supplier_name)
             if r.quantity != "":
                 acc["quantity"].append(ex.quantity.lower() == str(r.quantity).lower())
@@ -84,7 +82,7 @@ def main():
             if sub.empty:
                 continue
             entry["splits"][s] = classification_metrics(sub.true_label, sub.pred_label)
-            if s in ("test", "challenge"):
+            if s in ("test", "challenge", "indian"):
                 entry["ci"][s] = bootstrap_ci(sub.true_label, sub.pred_label)
                 err = sub[sub.true_label != sub.pred_label]
                 entry["errors"][s] = [
@@ -98,11 +96,18 @@ def main():
     grid = RESULTS / "tfidf_grid.csv"
     if grid.exists():
         metrics["tfidf_grid_top10"] = pd.read_csv(grid).head(10).to_dict(orient="records")
+    extra = {}
+    for key in MODEL_KEYS:
+        g = RESULTS / f"grid_{key}.csv"
+        if g.exists() and key in metrics["models"]:
+            extra[key] = pd.read_csv(g).head(3).to_dict(orient="records")
+    if extra:
+        metrics["extra_grids_top3"] = extra
     (RESULTS / "metrics.json").write_text(json.dumps(metrics, indent=2))
     (RESULTS / "EVALUATION_REPORT.md").write_text(render_report(metrics))
     print("wrote results/metrics.json and results/EVALUATION_REPORT.md")
     for key, e in metrics["models"].items():
-        for s in ("test", "challenge"):
+        for s in ("test", "challenge", "indian"):
             if s in e["splits"]:
                 m = e["splits"][s]
                 print(f"{e['label']:<34} {s:<10} n={m['n']:<3} acc={m['accuracy']:.3f} macroF1={m['macro_f1']:.3f} "
@@ -114,14 +119,17 @@ def render_report(m: dict) -> str:
     L.append("# ProcureGuard AI - Evaluation Report (auto-generated)\n")
     L.append(f"Generated: {m['generated_at']}. All numbers below are computed from `results/predictions_*.csv`.\n")
     L.append("**Read first:** the main dataset is synthetic and template-generated; labels are assigned by "
-             "construction and have not been independently annotated. The 'challenge' set (40 hand-written "
-             "messages) is the better indicator of generalisation, but it was written by the same author as the "
-             "rules, so it is not fully independent either. See README 'Limitations'.\n")
+             "construction and have not been independently annotated. The 'challenge' (40) and 'indian' (120) "
+             "sets were written message-by-message, never used for training or tuning, and are better "
+             "indicators of generalisation - but they are author-written (not real supplier emails), the "
+             "'indian' set has a single annotator so far, and the author also wrote the rules. "
+             "See README 'Limitations' and data/INDIAN_TEST_SET_CARD.md.\n")
     L.append("## Data\n")
     L.append("| Split | " + " | ".join(LABELS) + " | Total |\n|---|" + "---|" * (len(LABELS) + 1))
     for s, c in m["dataset"]["counts"].items():
         L.append(f"| {s} | " + " | ".join(str(c[l]) for l in LABELS) + f" | {sum(c.values())} |")
     for split, title in [("test", "Held-out test split (template groups never seen in training)"),
+                         ("indian", "Independently written Indian-English test set (never used for training or tuning)"),
                          ("challenge", "Hand-written challenge set (never used for training or tuning)"),
                          ("val", "Validation split (used for model selection - optimistic)")]:
         rows = [(k, e) for k, e in m["models"].items() if split in e["splits"]]
@@ -151,7 +159,7 @@ def render_report(m: dict) -> str:
             v = m["extraction"][s].get(f)
             cells.append(f"{v['value']:.3f} (n={v['n']})" if v else "-")
         L.append(f"| {f} | " + " | ".join(cells) + " |")
-    L.append("\n_Extraction rules were tuned on train/val only; test/challenge are untouched._\n")
+    L.append("\n_Extraction rules were tuned on train/val of the original 500 messages only; test, challenge and indian sets are untouched._\n")
     return "\n".join(L)
 
 

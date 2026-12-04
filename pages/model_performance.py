@@ -9,26 +9,29 @@ from utils.config import DISPLAY, LABELS, TEAL
 from utils.data_access import load_metrics
 from utils.ui import page_header, show_chart, show_df, style_fig
 
-page_header("Model Performance", "Rule-based NLP vs TF-IDF + Logistic Regression / SVM vs Transformer - same data, same labels")
+page_header("Model Performance", "Rule-based, classical ML, neural networks and transformers - same data, same labels")
 m = load_metrics()
 if not m:
     st.warning("No evaluation results yet. Run `python -m evaluation.run_baselines` then "
                "`python -m evaluation.run_evaluation` (see README).")
     st.stop()
 
-ALL = ["rule_based", "tfidf", "transformer"]
+ALL = registry.MODEL_KEYS
 present = [k for k in ALL if k in m["models"]]
 missing = [k for k in ALL if k not in m["models"]]
 st.caption(f"Results generated {m['generated_at']} from saved predictions. Every number on this page is read from "
            "`results/metrics.json`.")
-if "transformer" in missing:
-    st.info("**Transformer: not run yet.** No results are shown for it because none exist. Train it with the Colab "
-            "notebook (`notebooks/train_transformer_colab.ipynb`) or `python -m evaluation.train_transformer`, "
-            "then run `python -m evaluation.run_evaluation` and refresh this page.")
+if missing:
+    st.info("**Not run yet: " + ", ".join(registry.model_label(k) for k in missing) + ".** No results are shown for these because "
+            "none exist. The PyTorch models (BiLSTM, TextCNN, DistilBERT, XLM-RoBERTa) are trained with the Colab notebook "
+            "(`notebooks/train_neural_models_colab.ipynb`); then run `python -m evaluation.run_evaluation` and refresh this page.")
 
+_cnt = m.get("dataset", {}).get("counts", {})
+_n = lambda s: sum(_cnt.get(s, {}).values())  # noqa: E731
 SPLIT_NAMES = {
-    "test": "Test split - unseen template groups (n=77)",
-    "challenge": "Challenge set - 40 hand-written messages",
+    "test": f"Test split - unseen template groups (n={_n('test')})",
+    "indian": f"Indian-English test set - written independently, never trained on (n={_n('indian')})",
+    "challenge": f"Challenge set - {_n('challenge')} hand-written messages",
     "val": "Validation split - used to choose settings (optimistic)",
 }
 split = st.radio("Evaluation set", list(SPLIT_NAMES), format_func=lambda s: SPLIT_NAMES[s], horizontal=True)
@@ -65,14 +68,16 @@ if avail:
                                  arrayminus=[max(0, s["macro_f1"] - ci[0])]),
                     marker_color=TEAL, showlegend=False)
     fig.update_layout(title="Macro F1 with 95% bootstrap interval", yaxis=dict(range=[0, 1.12], title="macro F1"))
-    show_chart(style_fig(fig, 340))
+    fig.update_xaxes(tickangle=-25)
+    show_chart(style_fig(fig, 420))
     st.caption("Intervals resample messages. Messages from the same template are not independent, "
                "so the true uncertainty is larger than shown. Differences of a few points are not meaningful.")
 
 st.subheader("Confusion matrices")
 if avail:
-    cols = st.columns(len(avail))
-    for col, k in zip(cols, avail):
+    for chunk in [avail[i:i + 3] for i in range(0, len(avail), 3)]:
+      cols = st.columns(3)
+      for col, k in zip(cols, chunk):
         s = m["models"][k]["splits"][split]
         fig = px.imshow(s["confusion"], x=[DISPLAY[l] for l in LABELS], y=[DISPLAY[l] for l in LABELS], text_auto=True,
                         color_continuous_scale=[[0, "#FFFFFF"], [1, TEAL]], aspect="auto",
@@ -140,24 +145,31 @@ if ex:
     tab = []
     for f, nm in names.items():
         r = {"Field": nm}
-        for s in ("val", "test", "challenge"):
+        for s in ("val", "test", "challenge", "indian"):
             v = ex.get(s, {}).get(f)
             r[s] = f"{v['value']:.1%} (n={v['n']})" if v else "-"
         tab.append(r)
-    show_df(pd.DataFrame(tab).rename(columns={"val": "Validation", "test": "Test", "challenge": "Challenge"}))
+    show_df(pd.DataFrame(tab).rename(columns={"val": "Validation", "test": "Test", "challenge": "Challenge", "indian": "Indian set"}))
     st.caption("Measured with the dataset's true class so classification errors do not leak in. "
                "Extraction rules were tuned on train/validation only.")
 
 if m.get("tfidf_grid_top10"):
-    with st.expander("TF-IDF model selection: top 10 settings by validation macro-F1"):
+    with st.expander("TF-IDF + linear model selection: top 10 settings by validation macro-F1"):
         show_df(pd.DataFrame(m["tfidf_grid_top10"]))
+for _k, _rows in (m.get("extra_grids_top3") or {}).items():
+    with st.expander(f"{registry.model_label(_k)}: top 3 settings by validation macro-F1"):
+        show_df(pd.DataFrame(_rows))
 
 with st.expander("How to read these results (limitations)", expanded=False):
     st.markdown(
         "- The dataset is **synthetic and template-generated**; labels were assigned by construction, not by independent annotators.\n"
         "- **Test split** = whole template groups never seen in training - harder than a random split but still the same writing style.\n"
         "- The **rule-based** system was written by the same author as the templates, so its test score is flattering. "
-        "The **challenge set** is the better generalisation check, yet it was also written by that author.\n"
-        "- Small samples (n=77 and n=40) → large uncertainty. Do not claim one model is better on a gap of a few points.\n"
+        "The **Indian-English** and **challenge** sets were written message by message and never used for training or tuning, "
+        "so they are better generalisation checks - but they are still author-written (not real supplier emails), "
+        "and the Indian set has only one annotator so far.\n"
+        "- Every model is tuned the same way: a small grid scored on the validation split only, one fixed random seed (no averaging over seeds). "
+        "The PyTorch LSTM / CNN learn their word vectors from scratch on ~1,100 messages, so they are expected to need more data than the pretrained transformers.\n"
+        "- Small samples (n=40 and n=120) mean large uncertainty. Do not claim one model is better on a gap of a few points.\n"
         "- No real company data were used."
     )
