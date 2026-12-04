@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:14:59+00:00",
+  "generated_at": "2026-12-04T11:21:08+00:00",
   "labels": [
     "Firm",
     "Conditional",
@@ -3472,6 +3472,2417 @@
             "true_label": "No Commitment",
             "pred_label": "Conditional",
             "confidence": 0.9919135670778974,
+            "details": ""
+          }
+        ]
+      }
+    },
+    "lstm": {
+      "label": "Neural Network - BiLSTM (PyTorch)",
+      "splits": {
+        "train": {
+          "n": 1114,
+          "accuracy": 0.9991023339317774,
+          "macro_precision": 0.9991518235793045,
+          "macro_recall": 0.9990740740740741,
+          "macro_f1": 0.9991117646885123,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 362
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.9972222222222222,
+              "f1": 0.9986091794158554,
+              "support": 360
+            },
+            "No Commitment": {
+              "precision": 0.9974554707379135,
+              "recall": 1.0,
+              "f1": 0.9987261146496815,
+              "support": 392
+            }
+          },
+          "confusion": [
+            [
+              362,
+              0,
+              0
+            ],
+            [
+              0,
+              359,
+              1
+            ],
+            [
+              0,
+              0,
+              392
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 209,
+          "accuracy": 0.9473684210526315,
+          "macro_precision": 0.9552845528455284,
+          "macro_recall": 0.9490740740740741,
+          "macro_f1": 0.9484659360820351,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 66
+            },
+            "Conditional": {
+              "precision": 0.8658536585365854,
+              "recall": 1.0,
+              "f1": 0.9281045751633987,
+              "support": 71
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.8472222222222222,
+              "f1": 0.9172932330827067,
+              "support": 72
+            }
+          },
+          "confusion": [
+            [
+              66,
+              0,
+              0
+            ],
+            [
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              11,
+              61
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "test": {
+          "n": 215,
+          "accuracy": 0.8232558139534883,
+          "macro_precision": 0.850383141762452,
+          "macro_recall": 0.8260051095871992,
+          "macro_f1": 0.8207366404087715,
+          "per_class": {
+            "Firm": {
+              "precision": 0.7011494252873564,
+              "recall": 0.9104477611940298,
+              "f1": 0.7922077922077922,
+              "support": 67
+            },
+            "Conditional": {
+              "precision": 0.85,
+              "recall": 0.918918918918919,
+              "f1": 0.8831168831168831,
+              "support": 74
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.6486486486486487,
+              "f1": 0.7868852459016393,
+              "support": 74
+            }
+          },
+          "confusion": [
+            [
+              61,
+              6,
+              0
+            ],
+            [
+              6,
+              68,
+              0
+            ],
+            [
+              20,
+              6,
+              48
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 26,
+          "fn_firm": 6,
+          "conditional_called_firm": 6,
+          "fp_firm_rate": 0.17567567567567569,
+          "fn_firm_rate": 0.08955223880597014
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.85,
+          "macro_precision": 0.8611111111111112,
+          "macro_recall": 0.8521367521367522,
+          "macro_f1": 0.8499361430395913,
+          "per_class": {
+            "Firm": {
+              "precision": 0.75,
+              "recall": 0.9230769230769231,
+              "f1": 0.8275862068965517,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.888888888888889,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 0.8333333333333334,
+              "recall": 0.8333333333333334,
+              "f1": 0.8333333333333334,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              1
+            ],
+            [
+              2,
+              12,
+              1
+            ],
+            [
+              2,
+              0,
+              10
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 4,
+          "fn_firm": 1,
+          "conditional_called_firm": 2,
+          "fp_firm_rate": 0.14814814814814814,
+          "fn_firm_rate": 0.07692307692307693
+        },
+        "indian": {
+          "n": 120,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.8604149262043999,
+          "macro_recall": 0.8333333333333334,
+          "macro_f1": 0.8318999176320828,
+          "per_class": {
+            "Firm": {
+              "precision": 0.7222222222222222,
+              "recall": 0.975,
+              "f1": 0.8297872340425532,
+              "support": 40
+            },
+            "Conditional": {
+              "precision": 0.8947368421052632,
+              "recall": 0.85,
+              "f1": 0.8717948717948718,
+              "support": 40
+            },
+            "No Commitment": {
+              "precision": 0.9642857142857143,
+              "recall": 0.675,
+              "f1": 0.7941176470588236,
+              "support": 40
+            }
+          },
+          "confusion": [
+            [
+              39,
+              1,
+              0
+            ],
+            [
+              5,
+              34,
+              1
+            ],
+            [
+              10,
+              3,
+              27
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 15,
+          "fn_firm": 1,
+          "conditional_called_firm": 5,
+          "fp_firm_rate": 0.1875,
+          "fn_firm_rate": 0.025
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            0.772093023255814,
+            0.8697674418604651
+          ],
+          "macro_f1": [
+            0.7651293345458356,
+            0.8697403772126943
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.725,
+            0.95
+          ],
+          "macro_f1": [
+            0.7181375291375293,
+            0.9492426588993085
+          ]
+        },
+        "indian": {
+          "accuracy": [
+            0.7666666666666667,
+            0.9
+          ],
+          "macro_f1": [
+            0.7611639763104563,
+            0.8965344583886918
+          ]
+        }
+      },
+      "errors": {
+        "test": [
+          {
+            "message_id": "PG0011",
+            "message": "Hello, It is too early to give a delivery commitment for the M8 bolts. Kindly acknowledge receipt of this email.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.7023873925209045,
+            "details": ""
+          },
+          {
+            "message_id": "PG0026",
+            "message": "Hi, Kindly acknowledge receipt of this email. If a freight slot is confirmed, delivery of 1000 control panels will happen within six weeks. Best regards, Lotus Packaging Solutions",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9890208840370178,
+            "details": ""
+          },
+          {
+            "message_id": "PG0054",
+            "message": "Hi, The fuel injectors order is under review; no delivery date is available at present. Please note that the unit price has been revised by 8% due to higher raw material cost.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9555838108062744,
+            "details": ""
+          },
+          {
+            "message_id": "PG0130",
+            "message": "Good morning, Please contact our sales desk if you have any questions. It is too early to give a delivery commitment for the LED driver modules. Thanks, Nova Castings Ltd",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.4093621373176574,
+            "details": ""
+          },
+          {
+            "message_id": "PG0175",
+            "message": "Hi, The stainless steel flanges order is under review; no delivery date is available at present. A revised price quotation is attached; rates have increased by 10%. Warm regards, Sunrise Fasteners",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8745787739753723,
+            "details": ""
+          },
+          {
+            "message_id": "PG0182",
+            "message": "Dear Sir/Madam, If we have free production capacity, delivery of 1000 hydraulic valves will happen within 7 days. A revised price quotation is attached; rates have increased by 10%. Sincerely, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.999261200428009,
+            "details": ""
+          },
+          {
+            "message_id": "PG0195",
+            "message": "Hi, Please contact our sales desk if you have any questions. The rubber seals order is under review; no delivery date is available at present. Sincerely, Sunrise Fasteners",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7615311741828918,
+            "details": ""
+          },
+          {
+            "message_id": "PG0208",
+            "message": "Dear Procurement Team, If the advance payment is received, delivery of 800 pieces of brake pads will happen within 10-12 days. The updated price list is effective from next month. Warm regards, Helios Motors and Drives",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9985753297805786,
+            "details": ""
+          },
+          {
+            "message_id": "PG0214",
+            "message": "Dear Procurement Team, It is too early to give a delivery commitment for the fuel injectors. Sincerely, Ironwood Alloys",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.5719026327133179,
+            "details": ""
+          },
+          {
+            "message_id": "PG0216",
+            "message": "Good morning, If the steel supply is received, delivery of 80 brake pads will happen within one week. Please note that the unit price has been revised by 3% due to higher raw material cost. Best regards, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9561111927032472,
+            "details": ""
+          },
+          {
+            "message_id": "PG0253",
+            "message": "Hello, If we receive the advance payment, delivery of 250 packaging cartons will happen within ten days. Kindly acknowledge receipt of this email. Best regards, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9989940524101256,
+            "details": ""
+          },
+          {
+            "message_id": "PG0326",
+            "message": "Dear Sir/Madam, It is too early to give a delivery commitment for the gear shafts. Thanks, Ironwood Alloys",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.6953097581863403,
+            "details": ""
+          },
+          {
+            "message_id": "PG0365",
+            "message": "Hello, The control panels order is under review; no delivery date is available at present. The earlier batch had a dimensional deviation, which has been corrected. Thanks, Orion Steelworks",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9109823703765868,
+            "details": ""
+          },
+          {
+            "message_id": "PG0415",
+            "message": "It is too early to give a delivery commitment for the fuel injectors. We appreciate your patience. Warm regards, Meridian Electronics",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.6177924275398254,
+            "details": ""
+          },
+          {
+            "message_id": "PG0436",
+            "message": "Dear Team, The pneumatic cylinders order is under review; no delivery date is available at present. We appreciate your patience.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6408623456954956,
+            "details": ""
+          },
+          {
+            "message_id": "PG0470",
+            "message": "Dear Sir/Madam, If our raw material shipment arrives on time, delivery of 250 copper busbars will happen within 10-12 days. Please note that the unit price has been revised by 4% due to higher raw material cost. Regards, Atlas Bearings Co",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9563027024269104,
+            "details": ""
+          },
+          {
+            "message_id": "PG0562",
+            "message": "Dear Sir, At this stage we cannot say when 200 MT of forged flanges will be ready.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.83277827501297,
+            "details": ""
+          },
+          {
+            "message_id": "PG0599",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 2,500 kg of PVC granules. Please find the PO reference PO-99954 for your records. Regards, Jai Hind Forgings",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.972293734550476,
+            "details": ""
+          },
+          {
+            "message_id": "PG0659",
+            "message": "Dear Team, We commit to deliver 75 nos of CI castings within 72 hours from the PO date. Please feel free to call our office if required. Warm regards, Lakshmi Hydraulics",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9537336230278016,
+            "details": ""
+          },
+          {
+            "message_id": "PG0702",
+            "message": "Dear Team, We have received your reminder and are following up internally on 120 MT of MS angles.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9581202268600464,
+            "details": ""
+          },
+          {
+            "message_id": "PG0808",
+            "message": "Dear Team, We have received your reminder and are following up internally on 25 kg of transformer laminations. The earlier lot had a minor rust issue which we are looking into. Thanking you, Konkan Rubber Products",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9488040208816528,
+            "details": ""
+          },
+          {
+            "message_id": "PG0889",
+            "message": "Greetings, At this stage we cannot say when 25 nos of HT bolts will be ready. Reference: PO-80491.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7783648371696472,
+            "details": ""
+          },
+          {
+            "message_id": "PG0890",
+            "message": "Dear Sir/Madam, We have received your reminder and are following up internally on 1,500 nos of transformer laminations. Kindly acknowledge receipt of this mail. Warm regards, Pragati Metal Works",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9112921953201294,
+            "details": ""
+          },
+          {
+            "message_id": "PG0925",
+            "message": "Dear Purchase Team, We commit to deliver 400 pcs of aluminium bus bars within 4 days from the PO date. The earlier lot had a minor rust issue which we are looking into. Yours faithfully, Annapurna Packaging",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.8660165667533875,
+            "details": ""
+          },
+          {
+            "message_id": "PG0936",
+            "message": "Dear Team, We have received your reminder and are following up internally on 400 sets of HT bolts. Kindly acknowledge receipt of this mail. Regards, Sai Polymers Pvt Ltd",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9705562591552734,
+            "details": ""
+          },
+          {
+            "message_id": "PG0989",
+            "message": "Greetings, We commit to deliver 2,500 nos of forged flanges within one month from the PO date. Thanks for your continued support. Thanking you, Jai Hind Forgings",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9852197170257568,
+            "details": ""
+          },
+          {
+            "message_id": "PG1047",
+            "message": "Dear Sir/Madam, We commit to deliver 60 nos of MS angles within 4 days from the PO date. Reference: PO-99348. Yours faithfully, Rajesh Auto Components",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9435684084892272,
+            "details": ""
+          },
+          {
+            "message_id": "PG1108",
+            "message": "Good afternoon, Kindly acknowledge receipt of this mail. We have received your reminder and are following up internally on 1,200 nos of die-cast housings. With regards, Tirupati Steel Traders",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7855998873710632,
+            "details": ""
+          },
+          {
+            "message_id": "PG1128",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 800 nos of submersible pump parts. Please feel free to call our office if required.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.7200194597244263,
+            "details": ""
+          },
+          {
+            "message_id": "PG1152",
+            "message": "Dear Sir, We have received your reminder and are following up internally on 800 kg of ball valves. Please note that the rate has been revised by 4% due to the increase in raw material cost.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9320642352104188,
+            "details": ""
+          },
+          {
+            "message_id": "PG1206",
+            "message": "Greetings, We have received your reminder and are following up internally on 350 pcs of EN8 shafts. Warm regards, Konkan Rubber Products",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9494006633758544,
+            "details": ""
+          },
+          {
+            "message_id": "PG1255",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 350 MT of EN8 shafts. A few pieces in the last shipment were found with dimensional variation; we are checking the matter. Warm regards, Tirupati Steel Traders",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9978649020195008,
+            "details": ""
+          },
+          {
+            "message_id": "PG1310",
+            "message": "Respected Sir, At this stage we cannot say when 40 sets of HT bolts will be ready.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.798473596572876,
+            "details": ""
+          },
+          {
+            "message_id": "PG1311",
+            "message": "Dear Sir, Material has been handed over to the transporter and 75 nos of EN8 shafts will reach you in ten days. Kindly do the needful at your end. With regards, Pragati Metal Works",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.6860880255699158,
+            "details": ""
+          },
+          {
+            "message_id": "PG1367",
+            "message": "Dear Sir/Madam, At this stage we cannot say when 150 sets of ball valves will be ready. Hope this mail finds you well. With regards, Konkan Rubber Products",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8372536301612854,
+            "details": ""
+          },
+          {
+            "message_id": "PG1382",
+            "message": "Respected Sir, We commit to deliver 1,200 nos of LT panels within 4 days from the PO date. The earlier lot had a minor rust issue which we are looking into. Warm regards, Navbharat Wire Industries",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9876892566680908,
+            "details": ""
+          },
+          {
+            "message_id": "PG1413",
+            "message": "Greetings, We have received your reminder and are following up internally on 25 nos of corrugated boxes. Reference: PO-94185. Warm regards, Navbharat Wire Industries",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8633888363838196,
+            "details": ""
+          },
+          {
+            "message_id": "PG1526",
+            "message": "Respected Sir, At this stage we cannot say when 1,500 sets of transformer laminations will be ready. Our office will remain closed on account of the festival holiday. With regards, Sri Venkateshwara Castings",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5945351123809814,
+            "details": ""
+          }
+        ],
+        "challenge": [
+          {
+            "message_id": "CH007",
+            "message": "Delivery of the copper busbars is locked in for next week, no changes expected.",
+            "true_label": "Firm",
+            "pred_label": "No Commitment",
+            "confidence": 0.3999987542629242,
+            "details": ""
+          },
+          {
+            "message_id": "CH015",
+            "message": "If the bank confirms the advance transfer today, we will ship within 4 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9749041795730592,
+            "details": ""
+          },
+          {
+            "message_id": "CH017",
+            "message": "We are planning to complete delivery by 28 December, weather permitting.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": 0.6012735962867737,
+            "details": ""
+          },
+          {
+            "message_id": "CH022",
+            "message": "Our team will try to meet your requested date of 5 December, though no guarantee is given.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.991883397102356,
+            "details": ""
+          },
+          {
+            "message_id": "CH036",
+            "message": "Your order is in our system. Someone from logistics will contact you.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8661843538284302,
+            "details": ""
+          },
+          {
+            "message_id": "CH040",
+            "message": "Pricing is attached. Delivery terms will be discussed at the next meeting.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.997424840927124,
+            "details": ""
+          }
+        ],
+        "indian": [
+          {
+            "message_id": "IN032",
+            "message": "Order number 7781 is packed, invoiced and handed over to the transporter. It will reach you in 4 days.",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.7902628183364868,
+            "details": ""
+          },
+          {
+            "message_id": "IN047",
+            "message": "Tentatively, the goods will reach your Hosur plant in 12 days. This is not guaranteed as our plant is running at full capacity.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9527530074119568,
+            "details": ""
+          },
+          {
+            "message_id": "IN055",
+            "message": "Subject to stock availability, we will supply 500 pcs within 4 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.5189710259437561,
+            "details": ""
+          },
+          {
+            "message_id": "IN065",
+            "message": "Approximately 15 days are required for delivery, provided our furnace is not overloaded with other orders.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": 0.8502646088600159,
+            "details": ""
+          },
+          {
+            "message_id": "IN067",
+            "message": "We plan to ship by 28 January 2027, weather permitting, as the river barge does not move during heavy rain.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.5805109143257141,
+            "details": ""
+          },
+          {
+            "message_id": "IN076",
+            "message": "If your side releases the pending payment, we will dispatch in 2 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.850486159324646,
+            "details": ""
+          },
+          {
+            "message_id": "IN080",
+            "message": "Production slot may be available for your order, so delivery by 10 February 2027 is possible if our other jobs finish as planned.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9690139293670654,
+            "details": ""
+          },
+          {
+            "message_id": "IN083",
+            "message": "Delivery of your order is postponed. The new date is yet to be decided.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6976416707038879,
+            "details": ""
+          },
+          {
+            "message_id": "IN087",
+            "message": "Sir, there is no update on your order at present. We will inform you as soon as we get clarity.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.953010082244873,
+            "details": ""
+          },
+          {
+            "message_id": "IN088",
+            "message": "Due to a machine breakdown, we cannot say when the order will be ready.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5310088396072388,
+            "details": ""
+          },
+          {
+            "message_id": "IN090",
+            "message": "The price of the item has gone up by 6% from this month. Kindly confirm that you are ok with the revised rate.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8161036968231201,
+            "details": ""
+          },
+          {
+            "message_id": "IN091",
+            "message": "We received your PO number 55421 and have forwarded it to the planning department.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.6026608943939209,
+            "details": ""
+          },
+          {
+            "message_id": "IN097",
+            "message": "Our typical delivery time is around 4 weeks for orders of this size.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5497832894325256,
+            "details": ""
+          },
+          {
+            "message_id": "IN101",
+            "message": "The shipment is stuck at the port and nobody can tell when it will be released.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9849212765693665,
+            "details": ""
+          },
+          {
+            "message_id": "IN106",
+            "message": "Your order is under process.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6695279479026794,
+            "details": ""
+          },
+          {
+            "message_id": "IN108",
+            "message": "We will need a price increase of 5% to continue this order. Delivery planning will be done after you confirm.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9236227869987488,
+            "details": ""
+          },
+          {
+            "message_id": "IN109",
+            "message": "The delivery date will be intimated after receiving the advance.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.9819303154945374,
+            "details": ""
+          },
+          {
+            "message_id": "IN111",
+            "message": "We have stopped production of this model. Kindly suggest an alternative part number.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6268711686134338,
+            "details": ""
+          },
+          {
+            "message_id": "IN112",
+            "message": "The factory is closed because of the local transporters' strike. We will let you know when work restarts.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.990390419960022,
+            "details": ""
+          },
+          {
+            "message_id": "IN114",
+            "message": "Material is still in testing. We can only tell the timeline after the lab report.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.999647855758667,
+            "details": ""
+          }
+        ]
+      }
+    },
+    "cnn": {
+      "label": "Neural Network - TextCNN (PyTorch)",
+      "splits": {
+        "train": {
+          "n": 1114,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 362
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 360
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 392
+            }
+          },
+          "confusion": [
+            [
+              362,
+              0,
+              0
+            ],
+            [
+              0,
+              360,
+              0
+            ],
+            [
+              0,
+              0,
+              392
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 209,
+          "accuracy": 0.9808612440191388,
+          "macro_precision": 0.9812781531531533,
+          "macro_recall": 0.9802188552188552,
+          "macro_f1": 0.9805160356884494,
+          "per_class": {
+            "Firm": {
+              "precision": 0.984375,
+              "recall": 0.9545454545454546,
+              "f1": 0.9692307692307692,
+              "support": 66
+            },
+            "Conditional": {
+              "precision": 0.9594594594594594,
+              "recall": 1.0,
+              "f1": 0.9793103448275862,
+              "support": 71
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.9861111111111112,
+              "f1": 0.993006993006993,
+              "support": 72
+            }
+          },
+          "confusion": [
+            [
+              63,
+              3,
+              0
+            ],
+            [
+              0,
+              71,
+              0
+            ],
+            [
+              1,
+              0,
+              71
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 3,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.006993006993006993,
+          "fn_firm_rate": 0.045454545454545456
+        },
+        "test": {
+          "n": 215,
+          "accuracy": 0.8,
+          "macro_precision": 0.8287581699346406,
+          "macro_recall": 0.8016001075702568,
+          "macro_f1": 0.8044150219219403,
+          "per_class": {
+            "Firm": {
+              "precision": 0.6333333333333333,
+              "recall": 0.8507462686567164,
+              "f1": 0.7261146496815286,
+              "support": 67
+            },
+            "Conditional": {
+              "precision": 0.8529411764705882,
+              "recall": 0.7837837837837838,
+              "f1": 0.8169014084507041,
+              "support": 74
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.7702702702702703,
+              "f1": 0.8702290076335879,
+              "support": 74
+            }
+          },
+          "confusion": [
+            [
+              57,
+              10,
+              0
+            ],
+            [
+              16,
+              58,
+              0
+            ],
+            [
+              17,
+              0,
+              57
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 33,
+          "fn_firm": 10,
+          "conditional_called_firm": 16,
+          "fp_firm_rate": 0.22297297297297297,
+          "fn_firm_rate": 0.14925373134328357
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.875,
+          "macro_precision": 0.8910256410256411,
+          "macro_recall": 0.8854700854700854,
+          "macro_f1": 0.8779133510167992,
+          "per_class": {
+            "Firm": {
+              "precision": 0.75,
+              "recall": 0.9230769230769231,
+              "f1": 0.8275862068965517,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.7333333333333333,
+              "f1": 0.846153846153846,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 0.9230769230769231,
+              "recall": 1.0,
+              "f1": 0.9600000000000001,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              12,
+              0,
+              1
+            ],
+            [
+              4,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              12
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 4,
+          "fn_firm": 1,
+          "conditional_called_firm": 4,
+          "fp_firm_rate": 0.14814814814814814,
+          "fn_firm_rate": 0.07692307692307693
+        },
+        "indian": {
+          "n": 120,
+          "accuracy": 0.8583333333333333,
+          "macro_precision": 0.8783580413297395,
+          "macro_recall": 0.8583333333333334,
+          "macro_f1": 0.8578494623655915,
+          "per_class": {
+            "Firm": {
+              "precision": 0.7547169811320755,
+              "recall": 1.0,
+              "f1": 0.8602150537634409,
+              "support": 40
+            },
+            "Conditional": {
+              "precision": 0.9428571428571428,
+              "recall": 0.825,
+              "f1": 0.88,
+              "support": 40
+            },
+            "No Commitment": {
+              "precision": 0.9375,
+              "recall": 0.75,
+              "f1": 0.8333333333333334,
+              "support": 40
+            }
+          },
+          "confusion": [
+            [
+              40,
+              0,
+              0
+            ],
+            [
+              5,
+              33,
+              2
+            ],
+            [
+              8,
+              2,
+              30
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 13,
+          "fn_firm": 0,
+          "conditional_called_firm": 5,
+          "fp_firm_rate": 0.1625,
+          "fn_firm_rate": 0.0
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            0.7441860465116279,
+            0.8511627906976744
+          ],
+          "macro_f1": [
+            0.7497356638173575,
+            0.8542438929072775
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.775,
+            0.975
+          ],
+          "macro_f1": [
+            0.7603519376178749,
+            0.967992372234935
+          ]
+        },
+        "indian": {
+          "accuracy": [
+            0.7916666666666666,
+            0.9166666666666666
+          ],
+          "macro_f1": [
+            0.7905709619006485,
+            0.916584393993151
+          ]
+        }
+      },
+      "errors": {
+        "test": [
+          {
+            "message_id": "PG0026",
+            "message": "Hi, Kindly acknowledge receipt of this email. If a freight slot is confirmed, delivery of 1000 control panels will happen within six weeks. Best regards, Lotus Packaging Solutions",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9170453548431396,
+            "details": ""
+          },
+          {
+            "message_id": "PG0088",
+            "message": "Hi, Thank you for your continued business. Once the steel supply is received, we will dispatch the bearing assemblies; transit takes about ten days. Sincerely, Helios Motors and Drives",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.6517482995986938,
+            "details": ""
+          },
+          {
+            "message_id": "PG0131",
+            "message": "Dear Procurement Team, We will deliver 120 pneumatic cylinders within two months provided the carrier confirms the pickup. Thank you for your continued business.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9634836316108704,
+            "details": ""
+          },
+          {
+            "message_id": "PG0182",
+            "message": "Dear Sir/Madam, If we have free production capacity, delivery of 1000 hydraulic valves will happen within 7 days. A revised price quotation is attached; rates have increased by 10%. Sincerely, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9997963309288024,
+            "details": ""
+          },
+          {
+            "message_id": "PG0208",
+            "message": "Dear Procurement Team, If the advance payment is received, delivery of 800 pieces of brake pads will happen within 10-12 days. The updated price list is effective from next month. Warm regards, Helios Motors and Drives",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9828485250473022,
+            "details": ""
+          },
+          {
+            "message_id": "PG0216",
+            "message": "Good morning, If the steel supply is received, delivery of 80 brake pads will happen within one week. Please note that the unit price has been revised by 3% due to higher raw material cost. Best regards, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9809207916259766,
+            "details": ""
+          },
+          {
+            "message_id": "PG0253",
+            "message": "Hello, If we receive the advance payment, delivery of 250 packaging cartons will happen within ten days. Kindly acknowledge receipt of this email. Best regards, Ironwood Alloys",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9647658467292786,
+            "details": ""
+          },
+          {
+            "message_id": "PG0358",
+            "message": "Dear Team, Kindly acknowledge receipt of this email. We will deliver 1200 sets of control panels within 5-7 working days provided the sample is approved by your team. Thanks, Lotus Packaging Solutions",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.913861095905304,
+            "details": ""
+          },
+          {
+            "message_id": "PG0394",
+            "message": "Hi, We will deliver 300 LED driver modules within ten working days provided there is no heavy rain. Warm regards, Lotus Packaging Solutions",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.8433946967124939,
+            "details": ""
+          },
+          {
+            "message_id": "PG0459",
+            "message": "Once the steel supply is received, we will dispatch the M8 bolts; transit takes about 48 hours. Best regards, Nova Castings Ltd",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.7771218419075012,
+            "details": ""
+          },
+          {
+            "message_id": "PG0484",
+            "message": "Dear Procurement Team, We will deliver 2000 sets of steel castings within three days provided the steel supply is received. Thank you for your continued business. Regards, Meridian Electronics",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9455798864364624,
+            "details": ""
+          },
+          {
+            "message_id": "PG0562",
+            "message": "Dear Sir, At this stage we cannot say when 200 MT of forged flanges will be ready.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7057958245277405,
+            "details": ""
+          },
+          {
+            "message_id": "PG0599",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 2,500 kg of PVC granules. Please find the PO reference PO-99954 for your records. Regards, Jai Hind Forgings",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9993638396263124,
+            "details": ""
+          },
+          {
+            "message_id": "PG0659",
+            "message": "Dear Team, We commit to deliver 75 nos of CI castings within 72 hours from the PO date. Please feel free to call our office if required. Warm regards, Lakshmi Hydraulics",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.93081796169281,
+            "details": ""
+          },
+          {
+            "message_id": "PG0669",
+            "message": "Dear Sir, We will do our best to deliver within 45 days, provided the inspection team passes the lot. Please find the PO reference PO-90251 for your records. With regards, Sri Venkateshwara Castings",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.7507620453834534,
+            "details": ""
+          },
+          {
+            "message_id": "PG0702",
+            "message": "Dear Team, We have received your reminder and are following up internally on 120 MT of MS angles.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9982290863990784,
+            "details": ""
+          },
+          {
+            "message_id": "PG0754",
+            "message": "Dear Sir/Madam, We commit to deliver 800 sets of HT bolts within 72 hours from the PO date. Our office will remain closed on account of the festival holiday. Warm regards, Om Sai Electricals",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.5377610325813293,
+            "details": ""
+          },
+          {
+            "message_id": "PG0776",
+            "message": "Respected Sir, We will do our best to deliver within two weeks, provided the transporter confirms a vehicle. Reference: PO-43207. Warm regards, Vijay Pumps and Valves",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.8341307044029236,
+            "details": ""
+          },
+          {
+            "message_id": "PG0801",
+            "message": "Good afternoon, We will do our best to deliver within 72 hours, provided the inspection team passes the lot. With regards, Pragati Metal Works",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.7299020290374756,
+            "details": ""
+          },
+          {
+            "message_id": "PG0808",
+            "message": "Dear Team, We have received your reminder and are following up internally on 25 kg of transformer laminations. The earlier lot had a minor rust issue which we are looking into. Thanking you, Konkan Rubber Products",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.972836434841156,
+            "details": ""
+          },
+          {
+            "message_id": "PG0867",
+            "message": "Respected Sir, We commit to deliver 120 MT of LT panels within 12-15 days from the PO date. Hope this mail finds you well. Regards, Sri Venkateshwara Castings",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.8204800486564636,
+            "details": ""
+          },
+          {
+            "message_id": "PG0883",
+            "message": "Dear Team, At this stage we cannot say when 150 MT of CNC turned pins will be ready. Reference: PO-44502.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.703668475151062,
+            "details": ""
+          },
+          {
+            "message_id": "PG0889",
+            "message": "Greetings, At this stage we cannot say when 25 nos of HT bolts will be ready. Reference: PO-80491.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7576836943626404,
+            "details": ""
+          },
+          {
+            "message_id": "PG0890",
+            "message": "Dear Sir/Madam, We have received your reminder and are following up internally on 1,500 nos of transformer laminations. Kindly acknowledge receipt of this mail. Warm regards, Pragati Metal Works",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9989504814147948,
+            "details": ""
+          },
+          {
+            "message_id": "PG0925",
+            "message": "Dear Purchase Team, We commit to deliver 400 pcs of aluminium bus bars within 4 days from the PO date. The earlier lot had a minor rust issue which we are looking into. Yours faithfully, Annapurna Packaging",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9853684306144714,
+            "details": ""
+          },
+          {
+            "message_id": "PG0936",
+            "message": "Dear Team, We have received your reminder and are following up internally on 400 sets of HT bolts. Kindly acknowledge receipt of this mail. Regards, Sai Polymers Pvt Ltd",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.996393620967865,
+            "details": ""
+          },
+          {
+            "message_id": "PG0989",
+            "message": "Greetings, We commit to deliver 2,500 nos of forged flanges within one month from the PO date. Thanks for your continued support. Thanking you, Jai Hind Forgings",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.6722734570503235,
+            "details": ""
+          },
+          {
+            "message_id": "PG1003",
+            "message": "We commit to deliver 240 MT of V-belts within 5 days from the PO date. Please find the PO reference PO-15806 for your records. With regards, Rajesh Auto Components",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.6646925210952759,
+            "details": ""
+          },
+          {
+            "message_id": "PG1047",
+            "message": "Dear Sir/Madam, We commit to deliver 60 nos of MS angles within 4 days from the PO date. Reference: PO-99348. Yours faithfully, Rajesh Auto Components",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.8263846039772034,
+            "details": ""
+          },
+          {
+            "message_id": "PG1061",
+            "message": "Dear Purchase Team, At this stage we cannot say when 1,200 kg of copper earthing strips will be ready. Warm regards, Shree Balaji Fasteners",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6708757281303406,
+            "details": ""
+          },
+          {
+            "message_id": "PG1075",
+            "message": "Greetings, We commit to deliver 800 pcs of die-cast housings within 4 days from the PO date. With regards, Tirupati Steel Traders",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.73409503698349,
+            "details": ""
+          },
+          {
+            "message_id": "PG1099",
+            "message": "Dear Sir, At this stage we cannot say when 75 kg of SS304 sheets will be ready. Kindly do the needful at your end. Regards, Annapurna Packaging",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7392894625663757,
+            "details": ""
+          },
+          {
+            "message_id": "PG1108",
+            "message": "Good afternoon, Kindly acknowledge receipt of this mail. We have received your reminder and are following up internally on 1,200 nos of die-cast housings. With regards, Tirupati Steel Traders",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9969498515129088,
+            "details": ""
+          },
+          {
+            "message_id": "PG1121",
+            "message": "Dear Team, We commit to deliver 2,500 kg of PVC granules within 45 days from the PO date. A few pieces in the last shipment were found with dimensional variation; we are checking the matter. Warm regards, Jai Hind Forgings",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9620181918144226,
+            "details": ""
+          },
+          {
+            "message_id": "PG1128",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 800 nos of submersible pump parts. Please feel free to call our office if required.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.990694522857666,
+            "details": ""
+          },
+          {
+            "message_id": "PG1149",
+            "message": "Good afternoon, We will do our best to deliver within 12-15 days, provided you sign off the drawing. A few pieces in the last shipment were found with dimensional variation; we are checking the matter. With regards, Bharat Precision Tools",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.7420967817306519,
+            "details": ""
+          },
+          {
+            "message_id": "PG1152",
+            "message": "Dear Sir, We have received your reminder and are following up internally on 800 kg of ball valves. Please note that the rate has been revised by 4% due to the increase in raw material cost.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9972288012504578,
+            "details": ""
+          },
+          {
+            "message_id": "PG1206",
+            "message": "Greetings, We have received your reminder and are following up internally on 350 pcs of EN8 shafts. Warm regards, Konkan Rubber Products",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.998556911945343,
+            "details": ""
+          },
+          {
+            "message_id": "PG1255",
+            "message": "Respected Sir, We have received your reminder and are following up internally on 350 MT of EN8 shafts. A few pieces in the last shipment were found with dimensional variation; we are checking the matter. Warm regards, Tirupati Steel Traders",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9974930286407472,
+            "details": ""
+          },
+          {
+            "message_id": "PG1256",
+            "message": "Dear Team, Thanks for your continued support. We will do our best to deliver within two weeks, provided a machine slot is free. Warm regards, Vijay Pumps and Valves",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.6344892382621765,
+            "details": ""
+          },
+          {
+            "message_id": "PG1374",
+            "message": "Dear Sir, At this stage we cannot say when 1,200 MT of SS304 sheets will be ready. Reference: PO-48588. Warm regards, Bharat Precision Tools",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.8043566346168518,
+            "details": ""
+          },
+          {
+            "message_id": "PG1382",
+            "message": "Respected Sir, We commit to deliver 1,200 nos of LT panels within 4 days from the PO date. The earlier lot had a minor rust issue which we are looking into. Warm regards, Navbharat Wire Industries",
+            "true_label": "Firm",
+            "pred_label": "Conditional",
+            "confidence": 0.9954777359962464,
+            "details": ""
+          },
+          {
+            "message_id": "PG1413",
+            "message": "Greetings, We have received your reminder and are following up internally on 25 nos of corrugated boxes. Reference: PO-94185. Warm regards, Navbharat Wire Industries",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9981708526611328,
+            "details": ""
+          }
+        ],
+        "challenge": [
+          {
+            "message_id": "CH007",
+            "message": "Delivery of the copper busbars is locked in for next week, no changes expected.",
+            "true_label": "Firm",
+            "pred_label": "No Commitment",
+            "confidence": 0.8686461448669434,
+            "details": ""
+          },
+          {
+            "message_id": "CH015",
+            "message": "If the bank confirms the advance transfer today, we will ship within 4 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9971204996109008,
+            "details": ""
+          },
+          {
+            "message_id": "CH018",
+            "message": "Your order may be delivered in 3 weeks. The date will move if the raw material is delayed.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.998741328716278,
+            "details": ""
+          },
+          {
+            "message_id": "CH022",
+            "message": "Our team will try to meet your requested date of 5 December, though no guarantee is given.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9608297944068908,
+            "details": ""
+          },
+          {
+            "message_id": "CH028",
+            "message": "Delivery should be with you in about 5 days, pending final quality inspection.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.916458547115326,
+            "details": ""
+          }
+        ],
+        "indian": [
+          {
+            "message_id": "IN047",
+            "message": "Tentatively, the goods will reach your Hosur plant in 12 days. This is not guaranteed as our plant is running at full capacity.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9958556294441224,
+            "details": ""
+          },
+          {
+            "message_id": "IN052",
+            "message": "Material will be delivered on 9 February 2027, unless there is a delay in customs.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9998132586479188,
+            "details": ""
+          },
+          {
+            "message_id": "IN055",
+            "message": "Subject to stock availability, we will supply 500 pcs within 4 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.5189495086669922,
+            "details": ""
+          },
+          {
+            "message_id": "IN065",
+            "message": "Approximately 15 days are required for delivery, provided our furnace is not overloaded with other orders.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": 0.9999997615814208,
+            "details": ""
+          },
+          {
+            "message_id": "IN067",
+            "message": "We plan to ship by 28 January 2027, weather permitting, as the river barge does not move during heavy rain.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": 0.8265953063964844,
+            "details": ""
+          },
+          {
+            "message_id": "IN076",
+            "message": "If your side releases the pending payment, we will dispatch in 2 days.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9787552952766418,
+            "details": ""
+          },
+          {
+            "message_id": "IN080",
+            "message": "Production slot may be available for your order, so delivery by 10 February 2027 is possible if our other jobs finish as planned.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.8978387713432312,
+            "details": ""
+          },
+          {
+            "message_id": "IN089",
+            "message": "Kindly let us know the quantity you need first. Only then can we think about timelines.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.7121257185935974,
+            "details": ""
+          },
+          {
+            "message_id": "IN090",
+            "message": "The price of the item has gone up by 6% from this month. Kindly confirm that you are ok with the revised rate.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6867700815200806,
+            "details": ""
+          },
+          {
+            "message_id": "IN091",
+            "message": "We received your PO number 55421 and have forwarded it to the planning department.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9917144179344176,
+            "details": ""
+          },
+          {
+            "message_id": "IN097",
+            "message": "Our typical delivery time is around 4 weeks for orders of this size.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.4386981427669525,
+            "details": ""
+          },
+          {
+            "message_id": "IN101",
+            "message": "The shipment is stuck at the port and nobody can tell when it will be released.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9790135622024536,
+            "details": ""
+          },
+          {
+            "message_id": "IN105",
+            "message": "Dear Sir, kindly note we are on annual shutdown from 25 December to 5 January. Orders will be taken up after we reopen.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.6124764084815979,
+            "details": ""
+          },
+          {
+            "message_id": "IN108",
+            "message": "We will need a price increase of 5% to continue this order. Delivery planning will be done after you confirm.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.7847052216529846,
+            "details": ""
+          },
+          {
+            "message_id": "IN110",
+            "message": "I am out of office till 10 January. For urgent delivery matters, please contact our sales manager.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5726420283317566,
+            "details": ""
+          },
+          {
+            "message_id": "IN113",
+            "message": "Tracking details will be shared shortly.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5477204918861389,
+            "details": ""
+          },
+          {
+            "message_id": "IN114",
+            "message": "Material is still in testing. We can only tell the timeline after the lab report.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.9999741315841676,
+            "details": ""
+          }
+        ]
+      }
+    },
+    "transformer": {
+      "label": "Transformer (DistilBERT)",
+      "splits": {
+        "train": {
+          "n": 1114,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 362
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 360
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 392
+            }
+          },
+          "confusion": [
+            [
+              362,
+              0,
+              0
+            ],
+            [
+              0,
+              360,
+              0
+            ],
+            [
+              0,
+              0,
+              392
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 209,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 66
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 71
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 72
+            }
+          },
+          "confusion": [
+            [
+              66,
+              0,
+              0
+            ],
+            [
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              72
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "test": {
+          "n": 215,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 67
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 74
+            }
+          },
+          "confusion": [
+            [
+              67,
+              0,
+              0
+            ],
+            [
+              0,
+              74,
+              0
+            ],
+            [
+              0,
+              0,
+              74
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.925,
+          "macro_precision": 0.9246031746031745,
+          "macro_recall": 0.9277777777777777,
+          "macro_f1": 0.925393784589187,
+          "per_class": {
+            "Firm": {
+              "precision": 0.9285714285714286,
+              "recall": 1.0,
+              "f1": 0.962962962962963,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 0.9285714285714286,
+              "recall": 0.8666666666666667,
+              "f1": 0.896551724137931,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 0.9166666666666666,
+              "recall": 0.9166666666666666,
+              "f1": 0.9166666666666666,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0
+            ],
+            [
+              1,
+              13,
+              1
+            ],
+            [
+              0,
+              1,
+              11
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 0,
+          "conditional_called_firm": 1,
+          "fp_firm_rate": 0.037037037037037035,
+          "fn_firm_rate": 0.0
+        },
+        "indian": {
+          "n": 120,
+          "accuracy": 0.9583333333333334,
+          "macro_precision": 0.9590852130325814,
+          "macro_recall": 0.9583333333333334,
+          "macro_f1": 0.9583124869710237,
+          "per_class": {
+            "Firm": {
+              "precision": 0.975,
+              "recall": 0.975,
+              "f1": 0.975,
+              "support": 40
+            },
+            "Conditional": {
+              "precision": 0.9285714285714286,
+              "recall": 0.975,
+              "f1": 0.951219512195122,
+              "support": 40
+            },
+            "No Commitment": {
+              "precision": 0.9736842105263158,
+              "recall": 0.925,
+              "f1": 0.9487179487179489,
+              "support": 40
+            }
+          },
+          "confusion": [
+            [
+              39,
+              0,
+              1
+            ],
+            [
+              1,
+              39,
+              0
+            ],
+            [
+              0,
+              3,
+              37
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 1,
+          "conditional_called_firm": 1,
+          "fp_firm_rate": 0.0125,
+          "fn_firm_rate": 0.025
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            1.0,
+            1.0
+          ],
+          "macro_f1": [
+            1.0,
+            1.0
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.825,
+            1.0
+          ],
+          "macro_f1": [
+            0.8300653594771242,
+            1.0
+          ]
+        },
+        "indian": {
+          "accuracy": [
+            0.9166666666666666,
+            0.9916666666666667
+          ],
+          "macro_f1": [
+            0.9171822729377325,
+            0.9912727433090981
+          ]
+        }
+      },
+      "errors": {
+        "test": [],
+        "challenge": [
+          {
+            "message_id": "CH017",
+            "message": "We are planning to complete delivery by 28 December, weather permitting.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9267650246620178,
+            "details": ""
+          },
+          {
+            "message_id": "CH022",
+            "message": "Our team will try to meet your requested date of 5 December, though no guarantee is given.",
+            "true_label": "Conditional",
+            "pred_label": "No Commitment",
+            "confidence": 0.972814679145813,
+            "details": ""
+          },
+          {
+            "message_id": "CH031",
+            "message": "Kindly share the revised specification. We will look at delivery once we have it.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.8869267106056213,
+            "details": ""
+          }
+        ],
+        "indian": [
+          {
+            "message_id": "IN022",
+            "message": "Order dispatched. LR 5531. Will reach day after tomorrow.",
+            "true_label": "Firm",
+            "pred_label": "No Commitment",
+            "confidence": 0.6961840987205505,
+            "details": ""
+          },
+          {
+            "message_id": "IN047",
+            "message": "Tentatively, the goods will reach your Hosur plant in 12 days. This is not guaranteed as our plant is running at full capacity.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9278734922409058,
+            "details": ""
+          },
+          {
+            "message_id": "IN087",
+            "message": "Sir, there is no update on your order at present. We will inform you as soon as we get clarity.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.9024538397789,
+            "details": ""
+          },
+          {
+            "message_id": "IN115",
+            "message": "Please advise whether you want partial or full supply. Once you decide we will see what is possible.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.9229742288589478,
+            "details": ""
+          },
+          {
+            "message_id": "IN120",
+            "message": "The consignment is delayed. We will inform you of the revised schedule once we get it from the courier.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.7436386346817017,
+            "details": ""
+          }
+        ]
+      }
+    },
+    "xlmr": {
+      "label": "Transformer (XLM-RoBERTa, multilingual)",
+      "splits": {
+        "train": {
+          "n": 1114,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 362
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 360
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 392
+            }
+          },
+          "confusion": [
+            [
+              362,
+              0,
+              0
+            ],
+            [
+              0,
+              360,
+              0
+            ],
+            [
+              0,
+              0,
+              392
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "val": {
+          "n": 209,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "Firm": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 66
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 71
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 72
+            }
+          },
+          "confusion": [
+            [
+              66,
+              0,
+              0
+            ],
+            [
+              0,
+              71,
+              0
+            ],
+            [
+              0,
+              0,
+              72
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 0,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0,
+          "fn_firm_rate": 0.0
+        },
+        "test": {
+          "n": 215,
+          "accuracy": 0.9906976744186047,
+          "macro_precision": 0.9906535947712419,
+          "macro_recall": 0.990990990990991,
+          "macro_f1": 0.9907275176865444,
+          "per_class": {
+            "Firm": {
+              "precision": 0.9852941176470589,
+              "recall": 1.0,
+              "f1": 0.9925925925925926,
+              "support": 67
+            },
+            "Conditional": {
+              "precision": 0.9866666666666667,
+              "recall": 1.0,
+              "f1": 0.9932885906040269,
+              "support": 74
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.972972972972973,
+              "f1": 0.9863013698630138,
+              "support": 74
+            }
+          },
+          "confusion": [
+            [
+              67,
+              0,
+              0
+            ],
+            [
+              0,
+              74,
+              0
+            ],
+            [
+              1,
+              1,
+              72
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.006756756756756757,
+          "fn_firm_rate": 0.0
+        },
+        "challenge": {
+          "n": 40,
+          "accuracy": 0.975,
+          "macro_precision": 0.9761904761904763,
+          "macro_recall": 0.9777777777777779,
+          "macro_f1": 0.9761600681140911,
+          "per_class": {
+            "Firm": {
+              "precision": 0.9285714285714286,
+              "recall": 1.0,
+              "f1": 0.962962962962963,
+              "support": 13
+            },
+            "Conditional": {
+              "precision": 1.0,
+              "recall": 0.9333333333333333,
+              "f1": 0.9655172413793104,
+              "support": 15
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 12
+            }
+          },
+          "confusion": [
+            [
+              13,
+              0,
+              0
+            ],
+            [
+              1,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              12
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 0,
+          "conditional_called_firm": 1,
+          "fp_firm_rate": 0.037037037037037035,
+          "fn_firm_rate": 0.0
+        },
+        "indian": {
+          "n": 120,
+          "accuracy": 0.9666666666666667,
+          "macro_precision": 0.9686141047456985,
+          "macro_recall": 0.9666666666666667,
+          "macro_f1": 0.9662927212423442,
+          "per_class": {
+            "Firm": {
+              "precision": 0.975609756097561,
+              "recall": 1.0,
+              "f1": 0.9876543209876543,
+              "support": 40
+            },
+            "Conditional": {
+              "precision": 0.9302325581395349,
+              "recall": 1.0,
+              "f1": 0.963855421686747,
+              "support": 40
+            },
+            "No Commitment": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9473684210526316,
+              "support": 40
+            }
+          },
+          "confusion": [
+            [
+              40,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0
+            ],
+            [
+              1,
+              3,
+              36
+            ]
+          ],
+          "labels": [
+            "Firm",
+            "Conditional",
+            "No Commitment"
+          ],
+          "fp_firm": 1,
+          "fn_firm": 0,
+          "conditional_called_firm": 0,
+          "fp_firm_rate": 0.0125,
+          "fn_firm_rate": 0.0
+        }
+      },
+      "ci": {
+        "test": {
+          "accuracy": [
+            0.9767441860465116,
+            1.0
+          ],
+          "macro_f1": [
+            0.976092577698783,
+            1.0
+          ]
+        },
+        "challenge": {
+          "accuracy": [
+            0.925,
+            1.0
+          ],
+          "macro_f1": [
+            0.9164922935357719,
+            1.0
+          ]
+        },
+        "indian": {
+          "accuracy": [
+            0.9333333333333333,
+            0.9916666666666667
+          ],
+          "macro_f1": [
+            0.9282532456005247,
+            0.992088083506069
+          ]
+        }
+      },
+      "errors": {
+        "test": [
+          {
+            "message_id": "PG1240",
+            "message": "Dear Sir/Madam, We cannot deliver 2,500 MT of EN8 shafts by 12th January 2027 and will not be able to ship before that. The earlier lot had a minor rust issue which we are looking into. With regards, Bharat Precision Tools",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.5197638869285583,
+            "details": ""
+          },
+          {
+            "message_id": "PG1526",
+            "message": "Respected Sir, At this stage we cannot say when 1,500 sets of transformer laminations will be ready. Our office will remain closed on account of the festival holiday. With regards, Sri Venkateshwara Castings",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.5212807655334473,
+            "details": ""
+          }
+        ],
+        "challenge": [
+          {
+            "message_id": "CH017",
+            "message": "We are planning to complete delivery by 28 December, weather permitting.",
+            "true_label": "Conditional",
+            "pred_label": "Firm",
+            "confidence": 0.9797077775001526,
+            "details": ""
+          }
+        ],
+        "indian": [
+          {
+            "message_id": "IN097",
+            "message": "Our typical delivery time is around 4 weeks for orders of this size.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.657368004322052,
+            "details": ""
+          },
+          {
+            "message_id": "IN101",
+            "message": "The shipment is stuck at the port and nobody can tell when it will be released.",
+            "true_label": "No Commitment",
+            "pred_label": "Firm",
+            "confidence": 0.9094237089157104,
+            "details": ""
+          },
+          {
+            "message_id": "IN108",
+            "message": "We will need a price increase of 5% to continue this order. Delivery planning will be done after you confirm.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.5336843132972717,
+            "details": ""
+          },
+          {
+            "message_id": "IN115",
+            "message": "Please advise whether you want partial or full supply. Once you decide we will see what is possible.",
+            "true_label": "No Commitment",
+            "pred_label": "Conditional",
+            "confidence": 0.7202818393707275,
             "details": ""
           }
         ]
